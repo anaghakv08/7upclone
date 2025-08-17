@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7UP Product Section</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body {
+            background-color: #017b01; /* Dark green background */
+            font-family: Arial, sans-serif; /* Adjust font as needed */
+            overflow-x: hidden; /* Prevent horizontal scroll */
+        }
+        .section-background {
+            background-color: #017b01; /* Ensure the section has the correct background */
+            min-height: 100vh; /* Make sure it takes full viewport height */
+            padding: 50px 0; /* Add some padding top/bottom */
+        }
+
+        /* Text Styling */
+        .text-white-custom {
+            color: #ffffff;
+        }
+        .display-heading {
+            font-size: 4.5rem; /* Adjust as needed */
+            font-weight: bold;
+            line-height: 1;
+        }
+        .red-dot::after { /* Changed to after to put dot on right */
+            content: '•';
+            color: red;
+            font-size: 1.2em;
+            position: relative;
+            top: 0.1em;
+            margin-left: 0.05em; /* Small margin after the dot */
+        }
+        .lead-text {
+            font-size: 1.3rem; /* Adjust as needed */
+            line-height: 1.5;
+            max-width: 550px; /* Control line length for readability */
+            margin-left: auto; /* Center text within its column */
+            margin-right: auto; /* Center text within its column */
+        }
+
+        /* Product Cans Styling */
+        .can-container {
+            display: flex;
+            justify-content: center;
+            align-items: flex-end; /* Align cans to the bottom of their container */
+            position: relative;
+            z-index: 5; /* Ensure cans are above other elements if needed */
+            margin-bottom: 20px; /* Space below cans before arrows */
+        }
+        .product-can {
+            width: 160px; /* Adjust can width as needed */
+            height: auto;
+            transition: transform 0.3s ease-in-out; /* Smooth hover effect */
+            cursor: pointer;
+            margin: 0 -20px; /* Negative margin to overlap cans */
+            filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.4)); /* Shadow for depth */
+        }
+        .product-can:hover {
+            transform: translateY(-15px) scale(1.05); /* Lift and slightly enlarge on hover */
+        }
+        .product-can.active { /* For the "active" or center can */
+            transform: translateY(-20px) scale(1.1); /* Make the active can stand out more */
+            z-index: 2; /* Bring active can to front */
+        }
+
+        /* Arrows Styling */
+        .arrow-button {
+            background: none;
+            border: none;
+            color: white; /* Arrow color */
+            font-size: 3rem; /* Adjust arrow size */
+            cursor: pointer;
+            transition: color 0.2s ease-in-out;
+            padding: 0 15px;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.5); /* Add shadow to arrows */
+        }
+        .arrow-button:hover {
+            color: #ffcc00; /* Highlight on hover */
+        }
+
+        /* Glass image (bottom right) */
+        .glass-image {
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 500px; /* Adjust size of glass */
+            height: auto;
+            z-index: 0; /* Behind other content */
+            opacity: 0.7; /* Slightly transparent */
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 1200px) {
+            .display-heading {
+                font-size: 3.8rem;
+            }
+            .lead-text {
+                font-size: 1.1rem;
+            }
+            .product-can {
+                width: 130px;
+                margin: 0 -15px;
+            }
+            .arrow-button {
+                font-size: 2.5rem;
+            }
+            .glass-image {
+                width: 400px;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .display-heading {
+                font-size: 3rem;
+                text-align: center; /* Center text on smaller screens */
+            }
+            .lead-text {
+                font-size: 1rem;
+                text-align: center; /* Center text on smaller screens */
+                max-width: 90%;
+            }
+            .glass-image {
+                display: none; /* Hide glass image on smaller screens if it obstructs content */
+            }
+            /* Adjust column order for mobile */
+            .order-md-2 { order: 2; }
+            .order-md-1 { order: 1; }
+        }
+
+        @media (max-width: 768px) {
+            .section-background {
+                min-height: auto; /* Allow height to adjust for content */
+                padding: 30px 0;
+            }
+            .product-can {
+                width: 100px; /* Even smaller cans */
+                margin: 0 -10px;
+            }
+            .can-container {
+                flex-wrap: wrap; /* Allow cans to wrap if too many */
+                justify-content: center;
+                margin-bottom: 15px;
+            }
+            .arrow-button {
+                font-size: 2rem;
+            }
+             .product-section {
+                flex-direction: column; /* Stack product section vertically */
+            }
+            .product-content, .text-content {
+                width: 100%; /* Full width for both */
+                text-align: center;
+            }
+             .text-content {
+                padding-top: 30px; /* Add some space between cans and text */
+            }
+        }
+
+        @media (max-width: 576px) {
+            .display-heading {
+                font-size: 2.2rem;
+            }
+            .lead-text {
+                font-size: 0.9rem;
+            }
+            .product-can {
+                width: 80px; /* Smallest can size */
+                margin: 0 -5px;
+            }
+            .arrow-button {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container-fluid section-background d-flex align-items-center position-relative">
+        <div class="row w-100">
+            <div class="col-12 col-lg-7 d-flex flex-column justify-content-center align-items-center order-md-2 order-lg-1 product-content">
+                <div class="can-container mb-3">
+                    <img src="https://www.7up.com/images/products/7up-tropical.png" alt="7UP Zero Sugar Cherry Soda" class="product-can me-n4" id="can1">
+                    <img src="https://www.7up.com/images/products/7up-tropical.png" alt="7UP Tropical" class="product-can active" id="can2">
+                    <img src="https://www.7up.com/images/products/7up-tropical.png" alt="7UP Zero Sugar Tropical" class="product-can ms-n4" id="can3">
+                </div>
+                <div class="d-flex justify-content-center align-items-center">
+                    <button class="arrow-button" id="prevArrow"><i class="fas fa-chevron-left"></i></button>
+                    <button class="arrow-button" id="nextArrow"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+
+            <div class="col-12 col-lg-5 text-white-custom d-flex flex-column justify-content-center text-md-center text-lg-start order-md-1 order-lg-2 text-content">
+                <h1 class="display-heading mb-3">DRINK IT <br> STRAIGHT <span class="red-dot">UP</span>.</h1>
+                <p class="lead lead-text px-3 px-lg-0">
+                    7UP® products are made with high-quality ingredients. That's why every flavor delivers a crisp, clean, and refreshing taste. Click the cans or arrows to explore 7UP flavors.
+                </p>
+            </div>
+        </div>
+
+        <img src="http://googleusercontent.com/file_content/0" alt="Glass with ice" class="glass-image d-none d-lg-block">
+    </div>
+
+    <!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script>
+        // Optional: Basic JavaScript for can rotation/selection (conceptual)
+        const cans = document.querySelectorAll('.product-can');
+        const prevArrow = document.getElementById('prevArrow');
+        const nextArrow = document.getElementById('nextArrow');
+        let activeCanIndex = 1; // Start with the middle can active
+
+        function updateCanDisplay() {
+            cans.forEach((can, index) => {
+                can.classList.remove('active', 'me-n4', 'ms-n4');
+                can.style.display = 'none'; // Hide all by default
+
+                if (index === activeCanIndex) {
+                    can.classList.add('active');
+                    can.style.display = 'block'; // Show active can
+                } else if (index === (activeCanIndex - 1 + cans.length) % cans.length) {
+                    // Previous can
+                    can.style.display = 'block';
+                    can.classList.add('me-n4'); // Margin for left can
+                } else if (index === (activeCanIndex + 1) % cans.length) {
+                    // Next can
+                    can.style.display = 'block';
+                    can.classList.add('ms-n4'); // Margin for right can
+                }
+            });
+            // Re-order cans visually if needed for proper overlap, or use z-index directly.
+            // For simple 3 cans, the current CSS with active and negative margins usually handles it.
+        }
+
+        prevArrow.addEventListener('click', () => {
+            activeCanIndex = (activeCanIndex - 1 + cans.length) % cans.length;
+            updateCanDisplay();
+        });
+
+        nextArrow.addEventListener('click', () => {
+            activeCanIndex = (activeCanIndex + 1) % cans.length;
+            updateCanDisplay();
+        });
+
+        // Initialize display
+        updateCanDisplay();
+    </script> -->
+</body>
+</html>

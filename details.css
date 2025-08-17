@@ -1,0 +1,169 @@
+* {
+    font-family: "Libertinus Math", system-ui;
+    /* overflow-x: hidden; */
+}
+
+.navbar {
+    background-color: #017b01;
+    height: 120px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links li {
+    margin-right: 10px;
+    color: white;
+    font-weight: 800;
+}
+
+.nav-links a {
+    color: white;
+    font-weight: 800;
+    margin-right: 25px;
+    text-decoration: none;
+}
+
+.nav-item i {
+    font-weight: 500;
+
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+#hr {
+    width: 200px;
+    height: 0.1rem;
+    background-color: white;
+}
+
+
+/* detailss */
+
+.nav-buttons {
+    display: flex;
+    justify-content: end;
+    gap: 20px;
+    margin-top: 20px;
+    font-weight: 800;
+    font-size: 25px;
+}
+
+.nav-buttons a {
+    color: #017b01;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+/* cardss */
+h1 {
+    /* text-align: center; */
+    align-items: center;
+    font-size: 50px;
+    font-weight: bold;
+    color: #124e1c;
+}
+
+.head1 {
+    text-align: center;
+    font-size: 55px;
+    font-weight: 400;
+    color: #156823;
+}
+#hr1{
+    width: 50px;
+    height: 1.5rem;
+    color: #0fbd2c;
+}
+.subtitle {
+    text-align: center;
+    max-width: 700px;
+    margin: auto;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.section-title {
+    font-weight: bold;
+    color: #0b661a;
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+.unordlst {
+    list-style: none;
+    padding-left: 0;
+    font-size: 20px;
+}
+
+.unordlst li::before {
+    content: "• ";
+    color: #0b661a;
+}
+
+.box {
+    background-color: white;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.icon-text {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 20px;
+    color: #555;
+}
+
+.glass-tip {
+    font-style: italic;
+    color: #0b661a;
+    font-weight: 500;
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+
+.rainbow sherbet{
+    padding-top: 100px;
+}
+
+
+/* footer section */
+
+
+footer a:hover {
+    text-decoration: underline;
+    color: white;
+}
+
+footer {
+    background-color: rgb(58, 56, 56);
+    height: 130px;
+}
+
+.anchor a {
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.anchor a:hover {
+    text-decoration: underline;
+}
+
+.para {
+    font-size: 15px;
+}
+.green-box{
+    background-color: #017b01;
+    height: 300px;
+}

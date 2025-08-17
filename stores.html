@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./store.css">
+
+    <!-- bootstrap cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+
+    <!-- cdn font awesome -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Dancing+Script:wght@400..700&family=Libertinus+Math&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Oswald:wght@200..700&family=Pacifico&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+     <nav class="navbar navbar-expand-lg navbar-custom">
+        <div class="container-fluid justify-content-between">
+            <div>
+                <a class="navbar-brand" href="./homepage.html">
+                    <img src="https://www.7up.com/images/7up-logo-large.png" alt="" width="85px" height="75px">
+
+                </a>
+            </div>
+            <div>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                    <div class="navbar-nav nav-links">
+                        <a class="nav-link" aria-current="page" href="./product.html">PRODUCTS</a>
+                        <a class="nav-link" href="./recipes.html">RECIPES</a>
+                        <a class="nav-link" href="./stores.html">STORES</a>
+                        <ul class="d-flex">
+                            <li class="nav-item">
+                                <i class="fa-brands fa-facebook fs-4"></i>
+                            </li>
+                            <li class="nav-item">
+                                <i class="fa-brands fa-instagram fs-4"></i>
+                            </li>
+                            <li class="nav-item">
+                                <i class="fa-brands fa-tiktok fs-4"></i>
+                            </li>
+                            <li class="nav-item">
+                                <i class="fa-brands fa-x-twitter fs-4"></i>
+                            </li>
+                            <li class="nav-item">
+                                <i class="fa-brands fa-youtube fs-4"></i>
+                            </li>
+                            <li class="nav-item">
+                                <i class="fa-brands fa-pinterest fs-4"></i>
+                            </li>
+                        </ul>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div id="hr"></div>
+
+    <div class="container store-locator-section">
+        <h2 class="head2 mb-4">Stores</h2>
+
+        <div class="location-search-box">
+            <div>
+                <small class="text-muted">Searching for results near:</small>
+                <p class="mb-0 location-text" id="currentLocation">Kochi, Kerala 682017 <i
+                        class="bi bi-pencil-fill ms-2 edit-location-icon" style="cursor: pointer;"></i></p>
+            </div>
+            <div class="input-group w-auto d-none d-md-flex"> <input type="text" class="form-control"
+                    placeholder="Search By Keyword" aria-label="Search By Keyword">
+                <button class="btn btn-outline-secondary" type="button"><i class="bi bi-search"></i></button>
+            </div>
+        </div>
+        <div class="product-selection-section">
+            <h5 class="mb-3 text-muted">Select one or more products to begin.</h5>
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/972c0fe63e7f30a882c6652e622cc582-300x300.jpeg"
+                                alt="7UP Regular 20oz" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Regular 20oz</label>
+                        </div>
+
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/d60b03595e81715655f331c4ac8f8fa2-300x300.jpeg"
+                                alt="7UP Cherry 20oz" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Cherry 20oz</label>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/79975973cf4f2a758cea4378d75d7e9c-300x300.jpeg"
+                                alt="7UP Cherry 2L" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Cherry 2L</label>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/b5b20c899491e2d63b4bd3835e9648f5-300x300.jpeg"
+                                alt="7UP Cherry Zero Sugar 2L" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Cherry Zero Sugar 2L</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/6f55b98c10a110c0ef52c6fdbf863f3c-300x300.jpeg"
+                                alt="7UP Regular 16oz 6 pack" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Regular 16oz 6
+                                pack</label>
+                        </div>
+
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/7d38c0dd84917a1242db821d5ddd8724-300x300.jpeg"
+                                alt="7UP Cherry 12oz 12 pack" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Cherry 12oz 12
+                                pack</label>
+                        </div>
+
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/1b0cd0e25728c3fa35dd9c8ae9295235-300x300.jpeg"
+                                alt="7UP Cherry Zero Sugar 12oz 12 pack" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Cherry Zero Sugar <br> 12oz
+                                12 pack</label>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/5cff16f2ba68b2273279a4936ba3247f-300x300.jpeg"
+                                alt="7UP Regular 10pk Mini" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Regular 10pk Mini</label>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/6c57e3452b047991f6445998f88afaa6-300x300.jpeg"
+                                alt="7UP Regular 12oz 12 pack" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Regular 12oz 12 pack</label>
+                        </div>
+
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/2239439e31f4f240a35d75a10cf933cc-300x300.jpeg"
+                                alt="7UP Regular 12oz 24 pack slab" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Regular 12oz 24 pack <br>
+                                slab</label>
+                        </div>
+
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/69a8158cc0bbf437251c253889b70c2e-300x300.jpeg"
+                                alt="7UP Regular 12oz 24 pack cube" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Regular 12oz 24 pack <br>
+                                cube</label>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/6426bab3526cb110408bb6c06a71c960-300x300.jpeg"
+                                alt="7UP Regular 12oz 36 pack" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Regular 12oz 36 pack</label>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/51c7db6125925a053331ccc4c14c465a-300x300.jpeg"
+                                alt="7UP Regular 12oz 6 pack" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Regular 12oz 6 pack</label>
+                        </div>
+
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/68d58b6e330338fc25601498e50f3d1c-300x300.jpeg"
+                                alt="7UP Regular 12oz 8 pack" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Regular 12oz 8 pack</label>
+                        </div>
+
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/569c79c3946239d2970cfae12fadf92b-300x300.jpeg"
+                                alt="7UP Regular 1L" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Regular 1L</label>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/2130111d458238824a52017942878ab7-300x300.jpeg"
+                                alt="7UP Regular 2L" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Regular 2L</label>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/47fc39453f30ae46499d966267f35ad0-300x300.jpeg"
+                                alt="7UP Regular 16.9oz 6pk" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Regular 16.9oz 6pk</label>
+                        </div>
+
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/843295855067d8b0b5e578ca53185e6a-300x300.jpeg"
+                                alt="7UP Regular 6pk Mini" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Regular 6pk Mini</label>
+                        </div>
+
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/97d41f6a881f941e184d82c3d67cb9e2-300x300.jpeg"
+                                alt="7UP Zero Sugar 10 pack  Mini" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Zero Sugar 10 pack <br>
+                                Mini</label>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/56bec67c91dc3705f78bff65ea2665a1-300x300.jpeg"
+                                alt="7UP Zero Sugar 12oz 12 pack" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Zero Sugar 12oz 12 <br>
+                                pack</label>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/3f42d389b28040b49032589444c17473-300x300.jpeg"
+                                alt="7UP Zero Sugar 12oz 24 pack" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Zero Sugar 12oz 24 <br>
+                                pack</label>
+                        </div>
+
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/8cd00e04612ef62d82d120247a1393be-300x300.jpeg"
+                                alt="7UP Zero Sugar 12oz 6 pack" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Zero Sugar 12oz 6 <br>
+                                pack</label>
+                        </div>
+
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/e5ce044e4b8a5fc3488895778155adfb-300x300.jpeg"
+                                alt="7UP Zero Sugar 12oz 8 pack" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Zero Sugar 12oz 8 <br>
+                                pack</label>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/dfbf3e03594215950497dd279319708e-300x300.jpeg"
+                                alt="7UP Zero Sugar 20oz" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Zero Sugar 20oz</label>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/450278cc6074d41de0eeffd9a4154699-300x300.jpeg"
+                                alt="7UP Zero Sugar 2L" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Zero Sugar 2L</label>
+                        </div>
+
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/ebb68ab017fa88f8ff09d356da222f8c-300x300.jpeg"
+                                alt="7UP Zero Sugar 16.9oz 6 pack" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Zero Sugar 16.9oz 6 <br>
+                                pack</label>
+                        </div>
+
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/118d6fb627d1b2d7e36966ab8a72dd6d-300x300.jpeg"
+                                alt="7UP Zero Sugar 6 pack Mini" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Zero Sugar 6 pack <br>
+                                Mini</label>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/e42b5f8826e4188db1af5dd75545b7d8-300x300.jpeg"
+                                alt="7UP Tropical Zero Sugar 12oz 12 pack" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Tropical Zero Sugar <br>
+                                12oz 12 pack</label>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/7416aac635c80798904269d3238f9009-300x300.jpeg"
+                                alt="7UP Tropical 12oz 12 pack" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Tropical 12oz 12 <br>
+                                pack</label>
+                        </div>
+
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/bb005ff83241ea32810fcf74459ff5a3-300x300.jpeg"
+                                alt="7UP Tropical Zero Sugar 20oz" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Tropical Zero Sugar <br>
+                                20oz <br> pack</label>
+                        </div>
+
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/25c96b03e672071d9287e15a20bb5b1d-300x300.jpeg"
+                                alt="7UP Tropical 20oz" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Tropical 20oz</label>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/6675e30151f689db6cbd0c2730986c3d-300x300.jpeg"
+                                alt="7UP Endless Summer 20oz" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Endless Summer <br>
+                                20oz</label>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/83a684bee4f694919c8cbcd1eab9799e-300x300.jpeg"
+                                alt="7UP Endless Summer  Zero Sugar 20oz" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Endless Summer <br> Zero
+                                Sugar 20oz</label>
+                        </div>
+
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/f6186e95429b204661e12f35d3875cc1-300x300.jpeg"
+                                alt="7UP Endless Summer 12oz 12 pack" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Endless <br> Summer 12oz 12
+                                pack</label>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-card">
+                            <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                            <img src="https://cdn.destinilocators.com/up/images/07b4c4101ad59c200e1f37d1c3cfe3e3-300x300.jpeg"
+                                alt="7UP Endless Summer Zero Sugar 12oz 12 pack" class="img-fluid">
+                            <label class="form-check-label product-name" for="product1">7UP Endless Summer <br> Zero
+                                Sugar 12oz 12 pack</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- center section -->
+
+    <div class="container">
+        <div class="header">
+              <p><a href="" class="destini-logo">Powered by <i class="fa-solid fa-location-dot"></i> Destini™ </a>
+                <a href="#"
+                    class="privacy-link">Privacy</a></p>
+            
+        </div>
+        <div class="content-text">
+            <p>This portion of the website is operated by Destini Product Locators. This entity has access to and
+                control over personal information <br> collected on this site</p>
+        </div>
+    </div>
+
+
+
+
+    <!-- Footer Section -->
+    <footer class="text-white">
+        <div class="container text-center">
+            <!-- Link Row -->
+            <div class="row justify-content-center mb-2">
+                <div class=" anchor col-auto pt-3">
+                    <a href="#" class="text-white mx-2">Privacy Policy</a>
+                    <a href="#" class="text-white mx-2">CA Notice of Collection</a>
+                    <a href="#" class="text-white mx-2">Do Not Sell or Share My Personal Information</a>
+                    <a href="#" class="text-white mx-2">Terms of Use</a>
+                    <a href="#" class="text-white mx-2">Accessibility</a>
+                    <a href="#" class="text-white mx-2">Contact</a>
+                    <a href="#" class="text-white mx-2">FAQ</a>
+                    <a href="#" class="text-white mx-2">Careers</a>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="row">
+                <div class=" para col text-center">
+
+                    <p>
+                        7UP and BE UPTIMISTIC are trademarks of Dr Pepper/Seven Up, Inc. © 2024 Dr Pepper/Seven Up, Inc.
+
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+</body>
+
+</html>

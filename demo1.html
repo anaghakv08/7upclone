@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7UP Recipes Grid</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body {
+            background-color: #017b01;
+            /* Dark green background */
+            font-family: Arial, sans-serif;
+            color: #fff;
+            /* Default text color */
+        }
+
+        /* Navigation Bar (as seen in the video at the top) */
+        .navbar-custom {
+            background-color: #017b01;
+            /* Match body background */
+            padding: 15px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar-custom .nav-link {
+            color: #fff;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin: 0 15px;
+            transition: color 0.3s ease;
+        }
+
+        .navbar-custom .nav-link:hover {
+            color: #ffc107;
+            /* Yellow highlight on hover */
+        }
+
+        .navbar-custom .navbar-brand {
+            color: #fff;
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+
+        /* Recipe Grid Section */
+        .recipes-grid-section {
+            padding: 50px 0;
+            background-color: #017b01;
+            /* Ensure background color */
+        }
+
+        /* Recipe Card Styling */
+        .recipe-card-wrapper {
+            padding: 10px;
+            /* Spacing around each card */
+        }
+
+        .recipe-card {
+            background-color: #333;
+            /* Dark background for initial state */
+            border-radius: 8px;
+            overflow: hidden;
+            position: relative;
+            cursor: pointer;
+            height: 300px;
+            /* Fixed height for consistent grid */
+            display: flex;
+            /* Use flex to center content */
+            justify-content: center;
+            align-items: center;
+            transition: all 0.3s ease;
+            /* Smooth transition for hover effects */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .recipe-card-content {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            /* Overlay for text */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            /* Hidden by default */
+            transition: opacity 0.3s ease;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .recipe-card:hover .recipe-card-content,
+        .recipe-card.active .recipe-card-content {
+            /* 'active' for programmatically shown content */
+            opacity: 1;
+            /* Show content on hover or if active */
+        }
+
+        .recipe-card-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            /* Cover the card area */
+            transition: transform 0.3s ease;
+        }
+
+        .recipe-card:hover .recipe-card-image {
+            transform: scale(1.05);
+            /* Slight zoom on image hover */
+        }
+
+        .recipe-title {
+            color: #fff;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .view-recipe-btn {
+            background-color: transparent;
+            border: 2px solid #fff;
+            color: #fff;
+            padding: 8px 15px;
+            font-size: 0.9rem;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        .view-recipe-btn:hover {
+            background-color: #ffc107;
+            /* Yellow background on hover */
+            border-color: #ffc107;
+            color: #000;
+        }
+
+        /* Specific card background colors/images from video */
+        /* These would ideally be background-images on .recipe-card or actual img tags */
+        /* For demonstration, let's use placeholder images and assume content overlays them */
+        .card-image-1 {
+            background-image: url('http://googleusercontent.com/file_content/0');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .card-image-2 {
+            background-image: url('http://googleusercontent.com/file_content/0');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .card-image-3 {
+            background-image: url('http://googleusercontent.com/file_content/0');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .card-image-4 {
+            background-image: url('http://googleusercontent.com/file_content/0');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .card-image-5 {
+            background-image: url('http://googleusercontent.com/file_content/0');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .card-image-6 {
+            background-image: url('http://googleusercontent.com/file_content/0');
+            background-size: cover;
+            background-position: center;
+        }
+
+
+        /* Responsive Adjustments */
+        @media (max-width: 992px) {
+            .recipe-card {
+                height: 250px;
+            }
+
+            .recipe-title {
+                font-size: 1.3rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .navbar-custom .nav-link {
+                margin: 0 10px;
+                font-size: 1rem;
+            }
+
+            .recipe-card {
+                height: 220px;
+            }
+
+            .recipe-title {
+                font-size: 1.2rem;
+            }
+
+            .view-recipe-btn {
+                font-size: 0.8rem;
+                padding: 6px 12px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .navbar-custom .navbar-nav {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .navbar-custom .nav-item {
+                margin: 5px 0;
+            }
+
+            .recipes-grid-section {
+                padding: 30px 0;
+            }
+
+            .recipe-card {
+                height: 200px;
+                /* Smaller cards on mobile */
+            }
+
+            .recipe-title {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">7UP</a> <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">PRODUCTS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">RECIPES</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">STORES</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container recipes-grid-section">
+        <div class="row">
+            <div class="col-12 col-md-6 col-lg-4 recipe-card-wrapper">
+                <div class="recipe-card" data-recipe-title="Classic 7UP® Margarita" data-recipe-url="#">
+                    <img src="http://googleusercontent.com/file_content/0" alt="Classic 7UP Margarita"
+                        class="recipe-card-image">
+                    <div class="recipe-card-content">
+                        <h3 class="recipe-title">Classic 7UP® Margarita</h3>
+                        <a href="#" class="view-recipe-btn">VIEW RECIPE <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 recipe-card-wrapper">
+                <div class="recipe-card" data-recipe-title="7UP® Side-Down Cake" data-recipe-url="#">
+                    <img src="http://googleusercontent.com/file_content/0" alt="7UP Side-Down Cake"
+                        class="recipe-card-image">
+                    <div class="recipe-card-content">
+                        <h3 class="recipe-title">7UP® Side-Down Cake</h3>
+                        <a href="#" class="view-recipe-btn">VIEW RECIPE <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 recipe-card-wrapper">
+                <div class="recipe-card" data-recipe-title="7UP® Rum Rambler" data-recipe-url="#">
+                    <img src="http://googleusercontent.com/file_content/0" alt="7UP Rum Rambler"
+                        class="recipe-card-image">
+                    <div class="recipe-card-content">
+                        <h3 class="recipe-title">7UP® Rum Rambler</h3>
+                        <a href="#" class="view-recipe-btn">VIEW RECIPE <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 recipe-card-wrapper">
+                <div class="recipe-card" data-recipe-title="Tequila Smash" data-recipe-url="#">
+                    <img src="http://googleusercontent.com/file_content/0" alt="Tequila Smash"
+                        class="recipe-card-image">
+                    <div class="recipe-card-content">
+                        <h3 class="recipe-title">Tequila Smash</h3>
+                        <a href="#" class="view-recipe-btn">VIEW RECIPE <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 recipe-card-wrapper">
+                <div class="recipe-card" data-recipe-title="Tropical Snakebite" data-recipe-url="#">
+                    <img src="http://googleusercontent.com/file_content/0" alt="Tropical Snakebite"
+                        class="recipe-card-image">
+                    <div class="recipe-card-content">
+                        <h3 class="recipe-title">Tropical Snakebite</h3>
+                        <a href="#" class="view-recipe-btn">VIEW RECIPE <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 recipe-card-wrapper">
+                <div class="recipe-card" data-recipe-title="7&7" data-recipe-url="#">
+                    <img src="http://googleusercontent.com/file_content/0" alt="7&7" class="recipe-card-image">
+                    <div class="recipe-card-content">
+                        <h3 class="recipe-title">7&7</h3>
+                        <a href="#" class="view-recipe-btn">VIEW RECIPE <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+
+    <script>
+        // Optional JavaScript to simulate content appearing on "scroll" or page load
+        document.addEventListener('DOMContentLoaded', function () {
+            const recipeCards = document.querySelectorAll('.recipe-card');
+
+            // Simulate a slight delay before some cards become "active"
+            setTimeout(() => {
+                // For demonstration, let's activate cards 0, 2, and 4 after a delay
+                // In a real scenario, this might be triggered by scroll events or actual data loading
+                if (recipeCards.length > 0) recipeCards[0].classList.add('active');
+                if (recipeCards.length > 2) recipeCards[2].classList.add('active');
+                if (recipeCards.length > 4) recipeCards[4].classList.add('active');
+            }, 500); // Activate after 0.5 seconds
+
+            // Attach click listeners to cards (optional)
+            recipeCards.forEach(card => {
+                card.addEventListener('click', function () {
+                    const recipeUrl = this.dataset.recipeUrl;
+                    if (recipeUrl && recipeUrl !== '#') {
+                        window.location.href = recipeUrl; // Navigate to recipe page
+                    } else {
+                        // If no URL, just toggle the 'active' class to show content
+                        this.classList.toggle('active');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+<!-- reciepeeeee -->
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lemon Lime Float</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .recipe-section {
+            background: linear-gradient(to right, #005f28 50%, #ffe600 50%);
+            padding: 60px 0;
+        }
+
+        .recipe-image {
+            max-width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .nav-buttons {
+            display: flex;
+            justify-content: end;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .nav-buttons a {
+            color: #005f28;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .nav-buttons a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="recipe-section text-center">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-10">
+                    <!-- Tooltip on image -->
+                    <img src="lemon-lime-float.jpg" class="recipe-image" alt="Lemon Lime Float" data-bs-toggle="tooltip"
+                        title="Lemon Lime Float recipe">
+                </div>
+            </div>
+
+            <!-- Prev/Next buttons -->
+            <div class="nav-buttons mt-4">
+                <a href="#">&#x276E; PREV</a>
+                <a href="#">NEXT &#x276F;</a>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Enable tooltips
+        const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+        tooltipTriggerList.forEach(el => new bootstrap.Tooltip(el));
+    </script>
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+<!-- details -->
+
+
+<nav class="navbar navbar-expand-lg ">
+    <div class="container-fluid">
+        <a class="navbar-brand ms-3" href="./product.html">
+            <img src="https://www.7up.com/images/7up-logo-large.png" alt="" width="85px" height="75px">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="nav-links ms-auto mb-2 mb-lg-0 d-flex align-items-lg-center">
+                <li><a href="#">PRODUCTS</a></li>
+                <li><a href="#">RECIPES</a></li>
+                <li><a href="#">STORES</a></li>
+                <li class="nav-item">
+                    <i class="fa-brands fa-facebook fs-4"></i>
+                </li>
+                <li class="nav-item">
+                    <i class="fa-brands fa-instagram fs-4"></i>
+                </li>
+                <li class="nav-item">
+                    <i class="fa-brands fa-tiktok fs-4"></i>
+                </li>
+                <li class="nav-item">
+                    <i class="fa-brands fa-x-twitter fs-4"></i>
+                </li>
+                <li class="nav-item">
+                    <i class="fa-brands fa-youtube fs-4"></i>
+                </li>
+                <li class="nav-item">
+                    <i class="fa-brands fa-pinterest fs-4"></i>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+<div id="hr"></div>
+
+
+<div>
+    <img src="https://www.7up.com/images/recipes/hero/dirty-shirley_hero.jpg" alt="" width="100%">
+</div>
+
+
+
+
+
+<!-- storess -->
+
+body {
+background-color: #f8f9fa; /* Light background */
+font-family: Arial, sans-serif;
+}
+.container {
+padding-top: 50px;
+padding-bottom: 50px;
+}
+.store-locator-section {
+background-color: #ffffff;
+border-radius: 8px;
+box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+padding: 30px;
+}
+.location-search-box {
+background-color: #f0f0f0; /* Light grey background for the box */
+padding: 15px 20px;
+border-radius: 6px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+margin-bottom: 30px;
+}
+.location-text {
+font-size: 1.1rem;
+color: #333;
+font-weight: bold;
+}
+.product-selection-section {
+margin-top: 30px;
+border-top: 1px solid #eee;
+padding-top: 20px;
+}
+.product-card {
+text-align: center;
+padding: 15px;
+border: 1px solid #e9ecef;
+border-radius: 8px;
+background-color: #fff;
+position: relative;
+height: 100%; /* Ensure cards are same height in a row */
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+align-items: center;
+}
+.product-card img {
+max-width: 80%;
+height: auto;
+margin-bottom: 10px;
+}
+.product-checkbox {
+position: absolute;
+top: 10px;
+right: 10px;
+width: 20px;
+height: 20px;
+cursor: pointer;
+}
+.product-name {
+font-weight: bold;
+color: #555;
+margin-top: auto; /* Push name to bottom if card content varies */
+}
+</style>
+</head>
+
+<body>
+
+    <div class="container store-locator-section">
+        <h2 class="mb-4">Stores</h2>
+
+        <div class="location-search-box">
+            <div>
+                <small class="text-muted">Searching for results near:</small>
+                <p class="mb-0 location-text" id="currentLocation">Kochi, Kerala 682017 <i
+                        class="bi bi-pencil-fill ms-2 edit-location-icon" style="cursor: pointer;"></i></p>
+            </div>
+            <div class="input-group w-auto d-none d-md-flex"> <input type="text" class="form-control"
+                    placeholder="Search By Keyword" aria-label="Search By Keyword">
+                <button class="btn btn-outline-secondary" type="button"><i class="bi bi-search"></i></button>
+            </div>
+        </div>
+
+        <div class="product-selection-section">
+            <h5 class="mb-3 text-muted">Select one or more products to begin.</h5>
+
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4" id="productCardsContainer">
+                <div class="col">
+                    <div class="product-card">
+                        <input type="checkbox" class="form-check-input product-checkbox" id="product1">
+                        <img src="https://via.placeholder.com/150x250/78c753/ffffff?text=7UP" alt="7UP Regular 20oz"
+                            class="img-fluid">
+                        <label class="form-check-label product-name" for="product1">7UP Regular 20oz</label>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="product-card">
+                        <input type="checkbox" class="form-check-input product-checkbox" id="product2">
+                        <img src="https://via.placeholder.com/150x250/e64673/ffffff?text=7UP+Cherry"
+                            alt="7UP Cherry 20oz" class="img-fluid">
+                        <label class="form-check-label product-name" for="product2">7UP Cherry 20oz</label>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="product-card">
+                        <input type="checkbox" class="form-check-input product-checkbox" id="product3">
+                        <img src="https://via.placeholder.com/150x250/e64673/ffffff?text=7UP+Cherry+2L"
+                            alt="7UP Cherry 2L" class="img-fluid">
+                        <label class="form-check-label product-name" for="product3">7UP Cherry 2L</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-4">
+            <button class="btn btn-success btn-lg d-none" id="findStoresBtn">Find Stores</button>
+        </div>
+
+    </div>
+
+
+</body>
+
+</html>

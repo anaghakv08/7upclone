@@ -1,0 +1,166 @@
+* {
+    font-family: "Libertinus Math", system-ui;
+    /* overflow-x: hidden; */
+}
+
+.navbar {
+    background-color:#017b01;
+    height: 120px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links li {
+    margin-right: 10px;
+    color: white;
+    font-weight: 800;
+}
+
+.nav-links a {
+    color: white;
+    font-weight: 800;
+    margin-right: 25px;
+    text-decoration: none;
+}
+.nav-item i{
+    font-weight: 500;
+    
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+#hr {
+    width: 200px;
+    height: 0.1rem;
+    background-color: white;
+}
+
+/* page */
+
+#products{
+    background-color:rgb(0, 174, 68);
+}
+
+
+
+
+ body {
+            background-color: #017b01; /* Dark green background */
+            font-family: Arial, sans-serif; /* Adjust font as needed */
+            overflow-x: hidden; /* Prevent horizontal scroll */
+        }
+        .section-background {
+            background-color: #017b01; /* Ensure the section has the correct background */
+            min-height: 100vh; /* Make sure it takes full viewport height */
+            padding: 200px ; /* Add some padding top/bottom */
+        }
+        
+    
+        /* Text Styling */
+        .text-white-custom {
+            color: #ffffff;
+        }
+        .display-heading {
+            font-size: 4.5rem; /* Adjust as needed */
+            font-weight: bold;
+            line-height: 1;
+        }
+        .red-dot::after { /* Changed to after to put dot on right */
+            content: '•';
+            color: red;
+            font-size: 1.2em;
+            position: relative;
+            top: 0.1em;
+            margin-left: 0.05em; /* Small margin after the dot */
+        }
+        .lead-text {
+            font-size: 1.3rem; /* Adjust as needed */
+            line-height: 1.5;
+            max-width: 550px; /* Control line length for readability */
+            margin-left: auto; /* Center text within its column */
+            margin-right: auto; /* Center text within its column */
+        }
+
+        /* Product Cans Styling */
+        .can-container {
+            display: flex;
+            justify-content: center;
+            align-items: flex-end; /* Align cans to the bottom of their container */
+            position: relative;
+            z-index: 5; /* Ensure cans are above other elements if needed */
+            margin-bottom: 20px; /* Space below cans before arrows */
+        }
+        .product-can {
+            width: 150px; /* Adjust can width as needed */
+            height: auto;
+            transition: transform 0.3s ease-in-out; /* Smooth hover effect */
+            cursor: pointer;
+            margin: 100px 30px; /* Negative margin to overlap cans */
+            filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.4)); /* Shadow for depth */
+        }
+        .product-can:hover {
+            transform: translateY(-15px) scale(1.05); /* Lift and slightly enlarge on hover */
+        }
+        .product-can.active { /* For the "active" or center can */
+            transform: translateY(-20px) scale(1.1); /* Make the active can stand out more */
+            z-index: 2; /* Bring active can to front */
+        }
+
+        /* Arrows Styling */
+        .arrow-button {
+            background: none;
+            border: none;
+            color: white; /* Arrow color */
+            font-size: 3rem; /* Adjust arrow size */
+            cursor: pointer;
+            transition: color 0.2s ease-in-out;
+            padding: 0 15px;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.5); /* Add shadow to arrows */
+        }
+        /* .arrow-button:hover {
+            color: #ffcc00; /* Highlight on hover */
+        /* } */
+
+        /* Glass image (bottom right) */
+        .glass-image {
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            padding-top: 50px;
+            margin-right:200px;
+            width: 400px; /* Adjust size of glass */
+            height: auto;
+            z-index: 0; /* Behind other content */
+            opacity: 0.7; /* Slightly transparent */
+        }
+        
+footer a:hover {
+    text-decoration: underline;
+    color: white;
+}
+
+footer {
+    background-color: rgb(58, 56, 56);
+    height: 130px;
+}
+
+.anchor a {
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.anchor a:hover {
+    text-decoration: underline;
+}
+
+.para {
+    font-size: 15px;
+}

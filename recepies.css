@@ -1,0 +1,189 @@
+* {
+    font-family: "Libertinus Math", system-ui;
+    /* overflow-x: hidden; */
+}
+
+.navbar-custom{
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    background-color: #017b01;
+    height: 120px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links li {
+    margin-right: 10px;
+    color: white;
+    font-weight: 800;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    font-weight: 800;
+    margin-right: 25px;
+    text-decoration: none;
+}
+
+.nav-item i {
+    font-weight: 500;
+
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+    color: #fff;
+}
+.nav-links a:visited{
+    color: #fff;
+}
+
+#hr {
+    width: 200px;
+    height: 0.1rem;
+    background-color: white;
+}
+
+.section-container{
+    background-color: #017b01;
+    padding: 60px 20px;
+    text-align: center;
+}
+.main-heading{
+    font-size: 3.5rem;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 40px;
+    color: white;
+}
+.shaker-icon{
+    font-size: 8rem;
+    color: yellow;
+    margin-bottom: 20px;
+}
+.randomize-button-container{
+    position: relative;
+    display: inline-block;
+    margin-bottom: 50px;
+}
+.randomize-button{
+    background-color: yellow;
+    color:#017b01;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: bacground-color 0.3s ease;
+}
+.randomize-button:hover{
+    background-color: #e0a800;
+}
+.randomize-button .close-icon{
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background-color: #dc3545;
+    color: white;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+
+/* card */
+
+.recipe-card-wrapper {
+            padding: 10px; /* Spacing around each card */
+        }
+
+        .recipe-card {
+            background-color: #333; /* Dark background for initial state */
+            border-radius: 8px;
+            overflow: hidden;
+            position: relative;
+            cursor: pointer;
+            height: 300px; /* Fixed height for consistent grid */
+            display: flex; /* Use flex to center content */
+            justify-content: center;
+            align-items: center;
+            transition: all 0.3s ease; /* Smooth transition for hover effects */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .recipe-card-content {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5); /* Overlay for text */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            opacity: 0; /* Hidden by default */
+            transition: opacity 0.3s ease;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .recipe-card:hover .recipe-card-content,
+        .recipe-card.active .recipe-card-content { /* 'active' for programmatically shown content */
+            opacity: 1; /* Show content on hover or if active */
+        }
+
+        .recipe-card-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Cover the card area */
+            transition: transform 0.3s ease;
+        }
+
+        .recipe-card:hover .recipe-card-image {
+            transform: scale(1.05); /* Slight zoom on image hover */
+        }
+
+        .recipe-title {
+            color: #fff;
+            font-size: 30px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .view-recipe-btn {
+            background-color: transparent;
+            /* border: 2px solid #fff; */
+            color: #fff;
+            padding: 8px 15px;
+            font-size: 20px;
+            font-weight: 700;
+            text-decoration: none;
+            /* border-radius: 5px; */
+            transition: all 0.3s ease;
+        }
+
+        /* .view-recipe-btn:hover {} */
+            /* background-color: #ffc107; /* Yellow background on hover */
+            /* border-color: #ffc107; */
+            /* color: #000;  */
+            /* text-decoration: underline; */
+        /* } */

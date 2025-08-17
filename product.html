@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./product.css">
+    <!-- bootstrap cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+
+    <!-- cdn font awesome -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Dancing+Script:wght@400..700&family=Libertinus+Math&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Oswald:wght@200..700&family=Pacifico&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- navbar -->
+
+    <nav class="navbar navbar-expand-lg ">
+        <div class="container-fluid">
+            <a class="navbar-brand ms-3" href="./homepage.html">
+                <img src="https://www.7up.com/images/7up-logo-large.png" alt="" width="85px" height="75px">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="nav-links ms-auto mb-2 mb-lg-0 d-flex align-items-lg-center">
+                    <li><a href="./product.html">PRODUCTS</a></li>
+                    <li><a href="./recipes.html">RECIPES</a></li>
+                    <li><a href="./stores.html">STORES</a></li>
+                    <li class="nav-item">
+                        <i class="fa-brands fa-facebook fs-4"></i>
+                    </li>
+                    <li class="nav-item">
+                        <i class="fa-brands fa-instagram fs-4"></i>
+                    </li>
+                    <li class="nav-item">
+                        <i class="fa-brands fa-tiktok fs-4"></i>
+                    </li>
+                    <li class="nav-item">
+                        <i class="fa-brands fa-x-twitter fs-4"></i>
+                    </li>
+                    <li class="nav-item">
+                        <i class="fa-brands fa-youtube fs-4"></i>
+                    </li>
+                    <li class="nav-item">
+                        <i class="fa-brands fa-pinterest fs-4"></i>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+            <div id="hr"></div>
+
+
+    <!-- productss -->
+
+     
+     
+     
+     <!-- <section id="products">
+        <div class="container-fluid d-flex justify-content-center align-items-center">
+            <div class="row">
+                <div class="col-6"></div>
+                <div class="col-6">
+                    <h1 class="display-1-custom mb-3">DRINK IT <br>STRAIGHT <span class="red-dot"></span>UP.</h1>
+                </div>
+            </div>
+
+        </div>
+
+    </section> -->
+    
+    <div class="container-fluid section-background d-flex align-items-center position-relative pt-5">
+        <div class="row w-100">
+            <div class="col-12 col-lg-7 d-flex flex-column justify-content-center align-items-center order-md-2 order-lg-1 product-content">
+                <div class="can-container mb-3">
+                  <a href="#head1">  <img src="https://www.7up.com/images/products/7up-cherry-zero-sugar.png" alt="7UP Zero Sugar Cherry Soda" class="product-can me-n4" id="can1"></a>
+                    <img src="https://www.7up.com/images/products/7up-tropical.png" alt="7UP Tropical" class="product-can active" id="can2">
+                    <img src="https://www.7up.com/images/products/7up.png" alt="7UP Zero Sugar Tropical" class="product-can ms-n4" id="can3">
+                </div>
+                <!-- <div class="d-flex justify-content-center align-items-center">
+                    <button class="arrow-button" id="prevArrow"><i class="fas fa-chevron-left"></i></button>
+                    <button class="arrow-button" id="nextArrow"><i class="fas fa-chevron-right"></i></button>
+                </div> -->
+            </div>
+
+            <div id="headstyle" class="col-12 col-lg-5 text-white-custom d-flex flex-column justify-content-center text-md-center text-lg-start order-md-1 order-lg-2 text-content">
+                <h1  id="head1" class="display-heading mb-3">DRINK IT <br> STRAIGHT <span class="red-dot">UP</span></h1>
+                <p class="lead lead-text px-3 px-lg-0">
+                    7UP® products are made with high-quality ingredients. That's why every flavor delivers a crisp, clean, and refreshing taste. Click the cans or arrows to explore 7UP flavors.
+                </p>
+            </div>
+        </div>
+
+        
+
+        <img src="https://www.7up.com/images/product_glass.png" alt="Glass with ice" class="glass-image d-none d-lg-block ">
+    </div>
+
+     <!-- Footer Section -->
+    <footer class="text-white">
+        <div class="container text-center">
+            <!-- Link Row -->
+            <div class="row justify-content-center mb-2">
+                <div class=" anchor col-auto pt-3">
+                    <a href="#" class="text-white mx-2">Privacy Policy</a>
+                    <a href="#" class="text-white mx-2">CA Notice of Collection</a>
+                    <a href="#" class="text-white mx-2">Do Not Sell or Share My Personal Information</a>
+                    <a href="#" class="text-white mx-2">Terms of Use</a>
+                    <a href="#" class="text-white mx-2">Accessibility</a>
+                    <a href="#" class="text-white mx-2">Contact</a>
+                    <a href="#" class="text-white mx-2">FAQ</a>
+                    <a href="#" class="text-white mx-2">Careers</a>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="row">
+                <div class=" para col text-center">
+
+                    <p>
+                        7UP and BE UPTIMISTIC are trademarks of Dr Pepper/Seven Up, Inc. © 2024 Dr Pepper/Seven Up, Inc.
+
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

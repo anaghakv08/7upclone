@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./recepies.css">
+    <!-- bootstrap cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+
+    <!-- cdn font awesome -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Dancing+Script:wght@400..700&family=Libertinus+Math&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Oswald:wght@200..700&family=Pacifico&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-custom">
+        <div class="container-fluid justify-content-between">
+            <div>
+                <a class="navbar-brand" href="./homepage.html">
+                    <img src="https://www.7up.com/images/7up-logo-large.png" alt="" width="85px" height="75px">
+
+                </a>
+            </div>
+            <div>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                    <div class="navbar-nav nav-links">
+                        <a class="nav-link" aria-current="page" href="./product.html">PRODUCTS</a>
+                        <a class="nav-link" href="./recipes.html">RECIPES</a>
+                        <a class="nav-link" href="./stores.html">STORES</a>
+                        <ul class="d-flex">
+                            <li class="nav-item">
+                                <i class="fa-brands fa-facebook fs-4"></i>
+                            </li>
+                            <li class="nav-item">
+                                <i class="fa-brands fa-instagram fs-4"></i>
+                            </li>
+                            <li class="nav-item">
+                                <i class="fa-brands fa-tiktok fs-4"></i>
+                            </li>
+                            <li class="nav-item">
+                                <i class="fa-brands fa-x-twitter fs-4"></i>
+                            </li>
+                            <li class="nav-item">
+                                <i class="fa-brands fa-youtube fs-4"></i>
+                            </li>
+                            <li class="nav-item">
+                                <i class="fa-brands fa-pinterest fs-4"></i>
+                            </li>
+                        </ul>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- <nav class="navbar navbar-expand-lg navbar-dark navbar-custom ">
+        <div class="container-fluid">
+            <a class="navbar-brand ms-3" href="./product.html">
+                <img src="https://www.7up.com/images/7up-logo-large.png" alt="" width="85px" height="75px">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="nav-links ms-auto mb-2 mb-lg-0 d-flex align-items-lg-center">
+                    <li><a href="#">PRODUCTS</a></li>
+                    <li><a href="./details.html">RECIPES</a></li>
+                    <li><a href="#">STORES</a></li>
+                    <li class="nav-item">
+                        <i class="fa-brands fa-facebook fs-4"></i>
+                    </li>
+                    <li class="nav-item">
+                        <i class="fa-brands fa-instagram fs-4"></i>
+                    </li>
+                    <li class="nav-item">
+                        <i class="fa-brands fa-tiktok fs-4"></i>
+                    </li>
+                    <li class="nav-item">
+                        <i class="fa-brands fa-x-twitter fs-4"></i>
+                    </li>
+                    <li class="nav-item">
+                        <i class="fa-brands fa-youtube fs-4"></i>
+                    </li>
+                    <li class="nav-item">
+                        <i class="fa-brands fa-pinterest fs-4"></i>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav> -->
+    <div id="hr"></div>
+
+
+    <!-- homee -->
+
+    <div class="container-fluid section-container">
+        <div class="row mb-5">
+            <div class="col-12">
+                <h2 class="main-heading">Bake, shake, and stir some <br>
+                    uptimism into your day</h2>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-12">
+                <i class="fas fa-cocktail shaker-icon"></i>
+            </div>
+        </div>
+
+        <div class="row mb-5">
+            <div class="col-12 randomize-button-container">
+                <button class="randomize-button">CLICK TO RANDOMIZE</button>
+                <div class="close-icon"><i class="fas fa-times"></i></div>
+            </div>
+        </div>
+
+        <!-- cards--- -->
+
+        <!-- <div class="container recipes-grid-section">
+            <div class="row">
+                <div class="col-12 col-md-6 col-lg-4 recipe-card-wrapper">
+                    <div class="recipe-card" data-recipe-title="Classic 7UP® Margarita" data-recipe-url="#">
+                        <img src="http://googleusercontent.com/file_content/0" alt="Classic 7UP Margarita"
+                            class="recipe-card-image">
+                        <div class="recipe-card-content">
+                            <h3 class="recipe-title">Classic 7UP® Margarita</h3>
+                            <a href="#" class="view-recipe-btn">VIEW RECIPE <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div> -->
+
+
+        <!-- card1 -->
+
+        <div class="container recipes-grid-section">
+            <div class="row">
+                <div class="col-md-4  col-lg-4 recipe-card-wrapper">
+                    <div class="recipe-card" data-recipe-title="DIRTY SHIRLEY" data-recipe-url="#">
+                        <img src="https://cdn.foodfanatic.com/uploads/2015/02/dirty-shirley-photo.jpg"
+                            alt="DIRTY SHIRLEY" class="recipe-card-image">
+                        <div class="recipe-card-content">
+                            <h3 class="recipe-title">DIRTY SHIRLEY</h3>
+                            <a href="./details.html#dirty_shirley" class="view-recipe-btn">VIEW RECIPE <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4  col-lg-4 recipe-card-wrapper">
+                    <div class="recipe-card" data-recipe-title="RAINBOW SHERBET FLOAT" data-recipe-url="#">
+                        <img src="https://www.7up.com/images/recipes/hero/rainbow-sherbet-float_hero_m.png"
+                            alt="RAINBOW SHERBET FLOAT" class="recipe-card-image">
+                        <div class="recipe-card-content">
+                            <h3 class="recipe-title">RAINBOW SHERBET <br> FLOAT</h3>
+                            <a href="./details.html#rainbow_sherbet" class="view-recipe-btn">VIEW RECIPE <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4  col-lg-4 recipe-card-wrapper">
+                    <div class="recipe-card" data-recipe-title="LEMON LIME FLOAT" data-recipe-url="#">
+                        <img src="https://www.7up.com/images/recipes/hero/lemon-lime-float_hero.jpg"
+                            alt="LEMON LIME FLOAT" class="recipe-card-image">
+                        <div class="recipe-card-content">
+                            <h3 class="recipe-title">LEMON LIME <br> FLOAT</h3>
+                            <a href="./details.html#lemonlimefloat" class="view-recipe-btn">VIEW RECIPE <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- card2 -->
+        <div class="container recipes-grid-section">
+            <div class="row">
+                <div class="col-md-4  col-lg-4 recipe-card-wrapper">
+                    <div class="recipe-card" data-recipe-title="SHIRLEY TEMPLE FLOAT" data-recipe-url="#">
+                        <img src="https://www.7up.com/images/recipes/hero/shirley-temple-float_hero_m.png"
+                            alt="SHIRLEY TEMPLE FLOAT" class="recipe-card-image">
+                        <div class="recipe-card-content">
+                            <h3 class="recipe-title">SHIRLEY TEMPLE FLOAT</h3>
+                            <a href="./details.html#shirleytemplefloat" class="view-recipe-btn">VIEW RECIPE <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4  col-lg-4 recipe-card-wrapper">
+                    <div class="recipe-card" data-recipe-title="7UP® SHERBET PUNCH" data-recipe-url="#">
+                        <img src="https://www.7up.com/images/recipes/hero/7up-sherbet-punch_hero.jpg"
+                            alt="7UP® SHERBET PUNCH" class="recipe-card-image">
+                        <div class="recipe-card-content">
+                            <h3 class="recipe-title">7UP® SHERBET PUNCH<br> FLOAT</h3>
+                            <a href="./details.html#sherbetpunch" class="view-recipe-btn">VIEW RECIPE <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4  col-lg-4 recipe-card-wrapper">
+                    <div class="recipe-card" data-recipe-title="SHIRLEY TEMPLE" data-recipe-url="#">
+                        <img src="https://images.immediate.co.uk/production/volatile/sites/30/2023/01/Shirley-temple-1e55cf0.jpg"
+                            alt="SHIRLEY TEMPLE" class="recipe-card-image">
+                        <div class="recipe-card-content">
+                            <h3 class="recipe-title">SHIRLEY TEMPLE</h3>
+                            <a href="./homepage.html#ShirleyTemple" class="view-recipe-btn">VIEW RECIPE <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+        <!-- card3 -->
+
+        <div class="container recipes-grid-section">
+            <div class="row">
+                <div class="col-md-4 col-lg-4 recipe-card-wrapper">
+                    <div class="recipe-card" data-recipe-title="7UP® RUM RAMBLER" data-recipe-url="#">
+                        <img src="https://www.7up.com/images/recipes/hero/7up-rum-rambler_hero.jpg"
+                            alt="7UP® RUM RAMBLER" class="recipe-card-image">
+                        <div class="recipe-card-content">
+                            <h3 class="recipe-title">7UP® RUM RAMBLER</h3>
+                            <a href="./details.html#7UP®RumRambler" class="view-recipe-btn">VIEW RECIPE <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4  col-lg-4 recipe-card-wrapper">
+                    <div class="recipe-card" data-recipe-title="7UP® SIDE-DOWN-CAKE" data-recipe-url="#">
+                        <img src="https://www.7up.com/images/recipes/hero/7up-bundt-cake_hero.jpg"
+                            alt="7UP® SIDE-DOWN-CAKE" class="recipe-card-image">
+                        <div class="recipe-card-content">
+                            <h3 class="recipe-title">7UP® SIDE-DOWN-CAKE<br> FLOAT</h3>
+                            <a href="./details.html#7UP®sidedown" class="view-recipe-btn">VIEW RECIPE <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4  col-lg-4 recipe-card-wrapper">
+                    <div class="recipe-card" data-recipe-title="CLASSIC 7UP® MARGARITA" data-recipe-url="#">
+                        <img src="https://www.7up.com/images/recipes/hero/classic-7up-margarita_hero_m.png"
+                            alt="CLASSIC 7UP® MARGARITA" class="recipe-card-image">
+                        <div class="recipe-card-content">
+                            <h3 class="recipe-title">CLASSIC 7UP® <br> MARGARITA</h3>
+                            <a href="./details.html#classic7UP®margarita" class="view-recipe-btn">VIEW RECIPE <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- card4 -->
+
+
+        <div class="container recipes-grid-section">
+            <div class="row">
+                <div class="col-md-4  col-lg-4 recipe-card-wrapper">
+                    <div class="recipe-card" data-recipe-title="TROPICAL SNAKEBITE" data-recipe-url="#">
+                        <img src="https://www.7up.com/images/recipes/hero/tropical-snakebite_hero_m.png"
+                            alt="TROPICAL SNAKEBITE" class="recipe-card-image">
+                        <div class="recipe-card-content">
+                            <h3 class="recipe-title">TROPICAL SNAKEBITE</h3>
+                            <a href="./details.html#Tropicalsnakebite" class="view-recipe-btn">VIEW RECIPE <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-4 recipe-card-wrapper">
+                    <div class="recipe-card" data-recipe-title="SLEIGH BELLS AND BUBBLES" data-recipe-url="#">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSecXIml5bTlmEioUAjXWtHk6GvmFZFYNku8g&s"
+                            alt="SLEIGH BELLS AND BUBBLES" class="recipe-card-image">
+                        <div class="recipe-card-content">
+                            <h3 class="recipe-title">SLEIGH BELLS AND BUBBLES</h3>
+                            <a href="./details.html#sleighbellsandbubbles" class="view-recipe-btn">VIEW RECIPE <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4  col-lg-4 recipe-card-wrapper">
+                    <div class="recipe-card" data-recipe-title="PINEAPPLE SHEET CAKE" data-recipe-url="#">
+                        <img src="https://www.tasteofhome.com/wp-content/uploads/2025/06/Pineapple-Sheet-Cake_EXPS_TOHcom25_3833_MD_P2_05_30_2b.jpg"
+                            alt="PINEAPPLE SHEET CAKE" class="recipe-card-image">
+                        <div class="recipe-card-content">
+                            <h3 class="recipe-title">PINEAPPLE SHEET CAKE</h3>
+                            <a href="./details.html#pineapplesheetcake" class="view-recipe-btn">VIEW RECIPE <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Cardd5 -->
+
+        <div class="container recipes-grid-section">
+            <div class="row">
+                <div class="col-md-4  col-lg-4 recipe-card-wrapper">
+                    <div class="recipe-card" data-recipe-title="7UP® HOLODAY PARTY PUNCH" data-recipe-url="#">
+                        <img src="https://3f4c2184e060ce99111b-f8c0985c8cb63a71df5cb7fd729edcab.ssl.cf2.rackcdn.com/media/10061/punch-it-up.jpg"
+                            alt="7UP® HOLODAY PARTY PUNCH" class="recipe-card-image">
+                        <div class="recipe-card-content">
+                            <h3 class="recipe-title">7UP® HOLODAY PARTY PUNCH</h3>
+                            <a href="./details.html#7upholidaypartypunch" class="view-recipe-btn">VIEW RECIPE <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4  col-lg-4 recipe-card-wrapper">
+                    <div class="recipe-card" data-recipe-title="TEQUILA SMASH" data-recipe-url="#">
+                        <img src="https://creative-culinary.com/wp-content/uploads/tequila-smash-scene.jpg"
+                            alt="TEQUILA SMASH" class="recipe-card-image">
+                        <div class="recipe-card-content">
+                            <h3 class="recipe-title">TEQUILA SMASH</h3>
+                            <a href="./details.html#tequilasmash" class="view-recipe-btn">VIEW RECIPE <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4  col-lg-4 recipe-card-wrapper">
+                    <div class="recipe-card" data-recipe-title="7UP® SUNRISE" data-recipe-url="#">
+                        <img src="https://i.pinimg.com/736x/bf/49/c7/bf49c78195191452a31c96bdff41cfad.jpg"
+                            alt="7UP® SUNRISE" class="recipe-card-image">
+                        <div class="recipe-card-content">
+                            <h3 class="recipe-title">7UP® SUNRISE</h3>
+                            <a href="./details.html#7UP®sunrise" class="view-recipe-btn">VIEW RECIPE <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- CARD6 -->
+
+        <div class="container recipes-grid-section">
+            <div class="row">
+                <div class="col-md-4 col-lg-4 recipe-card-wrapper">
+                    <div class="recipe-card" data-recipe-title="TROPICAL VACATION" data-recipe-url="#">
+                        <img src="https://www.7up.com/images/recipes/hero/tropical-vacation_hero.jpg"
+                            alt="TROPICAL VACATION" class="recipe-card-image">
+                        <div class="recipe-card-content">
+                            <h3 class="recipe-title">TROPICAL VACATION</h3>
+                            <a href="./details.html#Tropicalvacation" class="view-recipe-btn">VIEW RECIPE <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4  col-lg-4 recipe-card-wrapper">
+                    <div class="recipe-card" data-recipe-title="7UP® MOJITO" data-recipe-url="#">
+                        <img src="https://www.7up.com/images/recipes/hero/7up-mojito_hero_m.png" alt="7UP® MOJITO"
+                            class="recipe-card-image">
+                        <div class="recipe-card-content">
+                            <h3 class="recipe-title">7UP® MOJITO</h3>
+                            <a href="./details.html#7upmojito" class="view-recipe-btn">VIEW RECIPE <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4  col-lg-4 recipe-card-wrapper">
+                    <div class="recipe-card" data-recipe-title="CHERRY LIMEADE" data-recipe-url="#">
+                        <img src="https://pestoandpotatoes.com/wp-content/uploads/2024/06/CherryLimeade2-1024x1024.jpg"
+                            alt="CHERRY LIMEADE" class="recipe-card-image">
+                        <div class="recipe-card-content">
+                            <h3 class="recipe-title">CHERRY LIMEADE</h3>
+                            <a href="./details.html#cherrylimeade" class="view-recipe-btn">VIEW RECIPE <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- cardd7 -->
+
+
+        <div class="container recipes-grid-section">
+            <div class="row">
+                <div class="col-md-4  col-lg-4 recipe-card-wrapper">
+                    <div class="recipe-card" data-recipe-title="7UP® CAKE" data-recipe-url="#">
+                        <img src="https://www.theseasonedmom.com/wp-content/uploads/2024/10/7-up-cake-pound-cake-7-500x500.jpg"
+                            alt="7UP® CAKE" class="recipe-card-image">
+                        <div class="recipe-card-content">
+                            <h3 class="recipe-title">7UP® CAKE</h3>
+                            <a href="./details.html#7upCake" class="view-recipe-btn">VIEW RECIPE <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4  col-lg-4 recipe-card-wrapper">
+                    <div class="recipe-card" data-recipe-title="7UP® BISCUITS" data-recipe-url="#">
+                        <img src="https://cookiesandcups.com/wp-content/uploads/2022/08/7up-biscuits-7.jpg"
+                            alt="7UP® BISCUITS" class="recipe-card-image">
+                        <div class="recipe-card-content">
+                            <h3 class="recipe-title">7UP® BISCUITS</h3>
+                            <a href="./details.html7upbuiscuits" class="view-recipe-btn">VIEW RECIPE <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4  col-lg-4 recipe-card-wrapper">
+                    <div class="recipe-card" data-recipe-title="7 & 7" data-recipe-url="#">
+                        <img src="https://www.7up.com/images/recipes/hero/7-7_hero_m.png" alt="7 & 7"
+                            class="recipe-card-image">
+                        <div class="recipe-card-content">
+                            <h3 class="recipe-title">7 & 7</h3>
+                            <a href="./details.html#7&7" class="view-recipe-btn">VIEW RECIPE <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- LASTCARD -->
+
+
+        <div class="container recipes-grid-section">
+            <div class="row">
+                <div class="col-md-4  col-lg-4 recipe-card-wrapper">
+                    <div class="recipe-card" data-recipe-title="7UP® SHIRLEY TEMPLE BUNDT CAKE" data-recipe-url="#">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6i_q9pUcirnRcG9jnFRxYwajmBG_Ud8O-6A&s"
+                            alt="7UP® SHIRLEY TEMPLE BUNDT CAKE" class="recipe-card-image">
+                        <div class="recipe-card-content">
+                            <h3 class="recipe-title">7UP® SHIRLEY TEMPLE BUNDT CAKE</h3>
+                            <a href="./details.html#7upshirleytemplebundtcake" class="view-recipe-btn">VIEW RECIPE <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+
+
+            </div>
+
+</body>
+
+</html>

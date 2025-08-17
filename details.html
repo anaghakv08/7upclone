@@ -1,0 +1,1407 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./details.css">
+    <!-- bootstrap cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+
+    <!-- cdn font awesome -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Dancing+Script:wght@400..700&family=Libertinus+Math&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Oswald:wght@200..700&family=Pacifico&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg ">
+        <div class="container-fluid">
+            <a class="navbar-brand ms-3" href="./homepage.html">
+                <img src="https://www.7up.com/images/7up-logo-large.png" alt="" width="85px" height="75px">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="nav-links ms-auto mb-2 mb-lg-0 d-flex align-items-lg-center">
+                    <li><a href="#">PRODUCTS</a></li>
+                    <li><a href="#">RECIPES</a></li>
+                    <li><a href="#">STORES</a></li>
+                    <li class="nav-item">
+                        <i class="fa-brands fa-facebook fs-4"></i>
+                    </li>
+                    <li class="nav-item">
+                        <i class="fa-brands fa-instagram fs-4"></i>
+                    </li>
+                    <li class="nav-item">
+                        <i class="fa-brands fa-tiktok fs-4"></i>
+                    </li>
+                    <li class="nav-item">
+                        <i class="fa-brands fa-x-twitter fs-4"></i>
+                    </li>
+                    <li class="nav-item">
+                        <i class="fa-brands fa-youtube fs-4"></i>
+                    </li>
+                    <li class="nav-item">
+                        <i class="fa-brands fa-pinterest fs-4"></i>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div id="hr"></div>
+
+
+    <!-- images -->
+
+    <!-- <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <img src="https://www.7up.com/images/recipes/hero/dirty-shirley_hero.jpg" 
+             class="" 
+             alt="Lemon Lime Float" 
+             data-bs-toggle="tooltip" 
+             title="Lemon Lime Float recipe" width="100%">
+            </div>
+        </div>
+            <div class="nav-buttons pt-3 pe-3">
+      <a href="#">&#x276E; PREV</a>
+      <a href="#">NEXT &#x276F;</a>
+    </div>
+       </div> -->
+
+    <div class="box container">
+        <!-- shirley -->
+
+        <div id="dirty_shirley">
+            <h1 class="head1">DIRTY SHIRLEY</h1>
+            <!-- <div id="hr1"></div> -->
+            <p class="subtitle">
+                The most classic mocktail of all time has gone and grown up! The 7UP® <br> Dirty Shirley is an adult
+                twist on
+                the
+                classic. And the cherry on top is <br> literally the cherry you put on top.
+            </p>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="https://www.7up.com/images/recipes/hero/dirty-shirley_hero.jpg" alt="" width="380px"
+                        height="300px">
+                </div>
+                <div class="col-md-4">
+                    <div class="section-title">INGREDIENTS</div>
+                    <ul class="unordlst">
+                        <li>1 oz vodka</li>
+                        <li>5 oz 7UP® Shirley Temple (Regular or Zero Sugar)</li>
+                        <li>Splash of cherry juice from maraschino cherries</li>
+                        <li>Maraschino cherries, for garnish</li>
+                    </ul>
+                    <div class="icon-text mt-5">
+                        <img src="https://www.7up.com/images/opt-icons/ready-in.png" width="20px" alt=""> Ready In: 3
+                        minutes
+                    </div>
+                    <div class="icon-text">
+                        <img src="https://www.7up.com/images/opt-icons/serving-size.png" width="20px" alt=""> Serving
+                        Size: 1 person
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="section-title">DIRECTIONS</div>
+                    <ul class="unordlst">
+                        <li>In a cocktail shaker, combine all ingredients.</li>
+                        <li>Shake vigorously and pour over ice.</li>
+                    </ul>
+                    <p class="mt-3" style="font-size: 15px;"><strong>21+.</strong> Please Drink Responsibly.</p>
+                    <p class="glass-tip mt-5"> <img src="https://www.7up.com/images/recipes/icons/icon-highball.png"
+                            width="30px" alt=""> Best served in a rocks glass</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- sherbet -->
+
+        <div class=" mt-5" id="rainbow_sherbet">
+            <h1 class="head1">RAINBOW SHERBET FLOAT</h1>
+            <!-- <div id="hr1"></div> -->
+            <p class="subtitle">
+                You don’t need to be a wiz in the kitchen to pull off this recipe. Heck, you <br> don’t even need to own
+                an
+                apron. And even though it’s super simple, it’s <br> guaranteed to float your boat.
+            </p>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="https://www.7up.com/images/recipes/hero/rainbow-sherbet-float_hero.jpg" alt=""
+                        width="380px" height="300px">
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">INGREDIENTS</div>
+                    <ul class="unordlst">
+                        <li>2 scoops of sherbet</li>
+                        <li>6 oz of 7UP® (Regular or Zero Sugar) soda</li>
+                    </ul>
+                    <div class="icon-text mt-5">
+                        <img src="https://www.7up.com/images/opt-icons/ready-in.png" width="20px" alt=""> Ready In: 3
+                        minutes
+                    </div>
+                    <div class="icon-text">
+                        <img src="https://www.7up.com/images/opt-icons/serving-size.png" width="20px" alt=""> Serving
+                        Size: 1 person
+                    </div>
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">DIRECTIONS</div>
+                    <ul class="unordlst">
+                        <li>Scoop the sherbert into a glass.</li>
+                        <li>Add the 7UP® soda over top.</li>
+                        <li>Serve with a long spoon or straw.</li>
+                    </ul>
+                    <p class="glass-tip mt-4"> <img src="https://www.7up.com/images/recipes/icons/icon-highball.png"
+                            width="30px" alt="">Best served in a highball glass</p>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- lemon lime -->
+
+
+        <div class="mt-5" id="lemonlimefloat">
+            <h1 class="head1">LEMON LIME FLOAT</h1>
+            <!-- <div id="hr1"></div> -->
+            <p class="subtitle">
+                Everything is better with ice cream. And yes, we admit that even applies to <br> 7UP® soda. This zesty
+                twist
+                on a classic float is a sweet treat that’s sure to <br> delight your taste buds. Perfect for cooling
+                down on
+                summer afternoons or <br> evenings. We won’t tell anyone if you have one on a hot sunny morning <br>
+                either.
+
+            </p>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="https://www.7up.com/images/recipes/hero/lemon-lime-float_hero.jpg" alt="" width="380px"
+                        height="300px">
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">INGREDIENTS</div>
+                    <ul class="unordlst">
+                        <li>2 scoops of vanilla ice cream</li>
+                        <li>6 oz of 7UP® (Regular or Zero Sugar) soda</li>
+                        <li>2 lemons</li>
+                        <li>Lemon and lime for garnish</li>
+                    </ul>
+                    <div class="icon-text mt-5">
+                        <img src="https://www.7up.com/images/opt-icons/ready-in.png" width="20px" alt=""> Ready In: 3
+                        minutes
+                    </div>
+                    <div class="icon-text">
+                        <img src="https://www.7up.com/images/opt-icons/serving-size.png" width="20px" alt=""> Serving
+                        Size: 1 person
+                    </div>
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">DIRECTIONS</div>
+                    <ul class="unordlst">
+                        <li>Squeeze the juice from 2 lemons, strain, and set aside.</li>
+                        <li>Scoop the ice cream into a glass.</li>
+                        <li>Pour the reserved lemon juice over top.</li>
+                        <li>Add the 7UP® soda over top.</li>
+                        <li>Serve with a long spoon or straw.</li>
+                    </ul>
+                    <p class="glass-tip mt-2"><img src="https://www.7up.com/images/recipes/icons/icon-highball.png"
+                            width="30px" alt=""> Best served in a highball glass</p>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Shirley temple float -->
+
+        <div class=" mt-5" id="shirleytemplefloat">
+            <h1 class="head1"> SHIRLEY TEMPLE FLOAT</h1>
+            <!-- <div id="hr1"></div> -->
+            <p class="subtitle">
+                Turn up the volume on one of the most famous nonalcoholic mocktails with <br> the 7UP® Shirley Temple
+                float.
+                It’s the perfect way to take a household <br> staple like 7UP® soda and make it even more
+                crowd-pleasing. The
+                result is <br> equal parts refreshing and indulgent.
+            </p>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="https://www.7up.com/images/recipes/hero/shirley-temple-float_hero.jpg" alt=""
+                        width="380px" height="300px">
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">INGREDIENTS</div>
+                    <ul class="unordlst">
+                        <li>2 scoops of vanilla ice cream</li>
+                        <li>6 oz of 7UP® (Regular or Zero Sugar) soda</li>
+                        <li>Splash of grenadine syrup</li>
+                        <li>Garnish with maraschino cherries</li>
+                    </ul>
+                    <div class="icon-text mt-5">
+                        <img src="https://www.7up.com/images/opt-icons/ready-in.png" width="20px" alt=""> Ready In: 3
+                        minutes
+                    </div>
+                    <div class="icon-text">
+                        <img src="https://www.7up.com/images/opt-icons/serving-size.png" width="20px" alt=""> Serving
+                        Size: 1 person
+                    </div>
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">DIRECTIONS</div>
+                    <ul class="unordlst">
+                        <li>Scoop the ice cream into a glass.</li>
+                        <li>Add the grenadine syrup.</li>
+                        <li>Add the 7UP® soda over top.</li>
+                        <li>Add cherries for garnish.</li>
+                        <li>Serve with a long spoon or straw.</li>
+                    </ul>
+                    <p class="glass-tip mt-3"> <img
+                            src="https://www.7up.com/images/recipes/icons/icon-hurricane-glass.png" width="30px" alt="">
+                        Best served in a hurricane glass</p>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- sherbet punch -->
+
+        <div class="mt-5" id="sherbetpunch">
+            <h1 class="head1"> 7UP® SHERBET PUNCH</h1>
+            <!-- <div id="hr1"></div> -->
+            <p class="subtitle">
+                Forget about the correct pronunciation of this sweet, cold treat. What <br> matters most is that it is
+                one of
+                the easiest, and most fun, drinks to serve <br> at any party. While 7UP® Sherbet Punch may be a
+                throwback
+                recipe to <br> some, big-batch punches are making a comeback. Plus, this economical <br> and hassle-free
+                recipe
+                can go from mocktail to cocktail with the addition of <br> a spirit.
+            </p>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="https://www.7up.com/images/recipes/hero/7up-sherbet-punch_hero.jpg" alt="" width="380px"
+                        height="300px">
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">INGREDIENTS</div>
+                    <ul class="unordlst">
+                        <li>1 can frozen orange juice concentrate</li>
+                        <li>1/2 gallon sherbet (any flavor, recommend rainbow)</li>
+                        <li>2 L. 7UP®</li>
+                        <li>Lemon and lime, for garnish</li>
+
+                    </ul>
+                    <div class="icon-text mt-5">
+                        <img src="https://www.7up.com/images/opt-icons/ready-in.png" width="20px" alt=""> Ready In: 5
+                        minutes
+                    </div>
+                    <div class="icon-text">
+                        <img src="https://www.7up.com/images/opt-icons/serving-size.png" width="20px" alt=""> Serving
+                        Size: 10-12 people
+                    </div>
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">DIRECTIONS</div>
+                    <ul class="unordlst">
+                        <li>Add everything except for sherbet into a one-gallon punch bowl.</li>
+                        <li>Float scoops of sherbet on top.</li>
+                        <li>Let sherbet soften in the punch for a few minutes before serving.</li>
+                        <li>Garnish with slices of lemon and lime.</li>
+                    </ul>
+                    <p class="glass-tip mt-3"> <img
+                            src="https://www.7up.com/images/recipes/icons/icon-stemless-glass.png" width="30px" alt="">
+                        Best served in a stemless glasss</p>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- shirley temple -->
+
+
+        <div class=" mt-5" id="ShirleyTemple">
+            <h1 class="head1">SHIRLEY TEMPLE</h1>
+            <!-- <div id="hr1"></div> -->
+            <p class="subtitle">
+                The Shirley Temple might be the most famous nonalcoholic mocktail out <br> there. It’s the perfect way
+                to
+                take a household staple like 7UP® and make it <br> feel a little more fancy. Whether you’re making it
+                for a
+                mocktail-loving <br> crowd or the kids in the crowd, it’s one very simple recipe that should <br> always
+                be in
+                your go-to stack.
+            </p>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="https://www.7up.com/images/recipes/hero/shirley-temple_hero_m.png" alt="" width="380px"
+                        height="300px">
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">INGREDIENTS</div>
+                    <ul class="unordlst">
+                        <li>1/4 cup 7UP® or Zero Sugar 7UP®</li>
+                        <li>1-1/2 tbsp. grenadine syrup</li>
+                        <li>Ice</li>
+                        <li>Maraschino cherries, for garnish</li>
+                    </ul>
+                    <div class="icon-text mt-5">
+                        <img src="https://www.7up.com/images/opt-icons/ready-in.png" width="20px" alt=""> Ready In: 2
+                        minutes
+                    </div>
+                    <div class="icon-text">
+                        <img src="https://www.7up.com/images/opt-icons/serving-size.png" width="20px" alt=""> Serving
+                        Size: 1 person
+                    </div>
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">DIRECTIONS</div>
+                    <ul class="unordlst">
+                        <li>Mix together 7UP® or Zero Sugar 7UP®m and grenadine syrup.</li>
+                        <li>Pour over ice.</li>
+                        <li>Top with cherries.</li>
+                    </ul>
+                    <p class="glass-tip mt-3"> <img src="https://www.7up.com/images/recipes/icons/icon-highball.png"
+                            width="30px" alt="">
+                        Best served in a highball glass</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 7up rum rambler  -->
+
+        <div class=" mt-5" id="7UP®RumRambler">
+            <h1 class="head1">7UP® RUM RAMBLER</h1>
+            <!-- <div id="hr1"></div> -->
+            <p class="subtitle">
+                Mix up a 7UP® Rum Rambler cocktail, and discover the world of rum, which <br> comes in different
+                varieties,
+                each with its own characteristics. Rum begins <br> as a clear spirit (white rum). As it’s aged in
+                barrels, it
+                turns darker and <br> takes on bolder flavors. The longer it’s aged, the darker it gets. This recipe
+                <br> lets you
+                experience three types of rum!
+            </p>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="https://www.7up.com/images/recipes/hero/7up-rum-rambler_hero_m.png" alt="" width="380px"
+                        height="300px">
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">INGREDIENTS</div>
+                    <ul class="unordlst">
+                        <li>1/2 oz. rum</li>
+                        <li>1/2 oz. dark rum</li>
+                        <li>1/2 oz. white rum</li>
+                        <li>1/2 oz. triple sec</li>
+                        <li>/2 oz. vodka</li>
+                        <li>1/2 oz. pineapple juice</li>
+                        <li>1-1/2 oz. sour mix</li>
+                        <li>7UP®</li>
+                        <li>Ice</li>
+                    </ul>
+                    <div class="icon-text mt-5">
+                        <img src="https://www.7up.com/images/opt-icons/ready-in.png" width="20px" alt=""> Ready In: 3
+                        minutes
+                    </div>
+                    <div class="icon-text">
+                        <img src="https://www.7up.com/images/opt-icons/serving-size.png" width="20px" alt=""> Serving
+                        Size: 1 person
+                    </div>
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">DIRECTIONS</div>
+                    <ul class="unordlst">
+                        <li>In cocktail shaker, combine all but 7UP® and shake well.</li>
+                        <li>Strain over ice.</li>
+                        <li>Strain over ice.</li>
+                    </ul>
+                    <p class="mt-3" style="font-size: 15px;"><strong>21+.</strong> Please Drink Responsibly.</p>
+                    <p class="glass-tip mt-3"> <img src="https://www.7up.com/images/recipes/icons/icon-rocks-glass.png"
+                            width="30px" alt="">
+                        Best served in a rocks glass</p>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- 7up side down cake -->
+
+        <div class="mt-5" id="7UP®sidedowncake">
+            <h1 class="head1">7UP® SIDE-DOWN CAKE</h1>
+            <!-- <div id="hr1"></div> -->
+            <p class="subtitle">
+                Have your cake and literally drink it, in this sweet, pineapple-infused <br> cocktail we call the 7UP®
+                Side-Down Cake. Don’t forget to start with a glass <br> rimmed in sprinkles before you add ice and start
+                pouring! The sprinkle- <br> covered rim practically guarantees your friends will share a photo of it
+                (the <br>
+                ultimate compliment, right?).
+
+            </p>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="https://www.7up.com/images/recipes/hero/7upside-down-cake_hero.jpg" alt="" width="380px"
+                        height="300px">
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">INGREDIENTS</div>
+                    <ul class="unordlst">
+                        <li>2 oz. cake-flavored vodka</li>
+                        <li>1 oz. orange juice</li>
+                        <li>1 oz. pineapple juice</li>
+                        <li>7UP®, fill to the top</li>
+                        <li>Ice</li>
+                    </ul>
+                    <div class="icon-text mt-5">
+                        <img src="https://www.7up.com/images/opt-icons/ready-in.png" width="20px" alt=""> Ready In: 2
+                        minutes
+                    </div>
+                    <div class="icon-text">
+                        <img src="https://www.7up.com/images/opt-icons/serving-size.png" width="20px" alt=""> Serving
+                        Size: 1 person
+                    </div>
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">DIRECTIONS</div>
+                    <ul class="unordlst">
+                        <li>Rim glass with sprinkles</li>
+                        <li>Build the first three ingredients in the glass over ice, and fill to the top with 7UP®.</li>
+                        <li>Garnish with a cherry and an orange twist.</li>
+
+                    </ul>
+                    <p class="mt-3" style="font-size: 15px;"><strong>21+.</strong> Please Drink Responsibly.</p>
+                    <p class="glass-tip mt-3"> <img src="https://www.7up.com/images/recipes/icons/icon-rocks-glass.png"
+                            width="30px" alt="">
+                        Best served in a rocks glass</p>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- 7up margarita -->
+
+
+        <div class="mt-5" id="classic7UP®margarita">
+            <h1 class="head1"> CLASSIC 7UP® MARAGARITA </h1>
+            <!-- <div id="hr1"></div> -->
+            <p class="subtitle">
+                There are many stories of where the margarita came from and who <br> invented it. And while we know 7UP®
+                wasn’t in that original recipe, we think <br> it adds an extra element of refreshment with its mild
+                citrus
+                flavor and crisp bubbles. Shake it up and pour it over ice. We bet you’ll find the Classic 7UP <br>
+                Margarita
+                just as pleasing as the original.
+
+            </p>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="https://www.7up.com/images/recipes/hero/classic-7up-margarita_hero.jpg" alt=""
+                        width="380px" height="300px">
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">INGREDIENTS</div>
+                    <ul class="unordlst">
+                        <li>2 oz. tequila</li>
+                        <li>1/2 oz. simple syrup</li>
+                        <li>1/2 oz. orange liqueur</li>
+                        <li>1 oz. lime juice</li>
+                        <li>1/2 cup 7UP®</li>
+                        <li>Ice</li>
+                        <li>Salt and lime, for garnish</li>
+                    </ul>
+                    <div class="icon-text mt-5">
+                        <img src="https://www.7up.com/images/opt-icons/ready-in.png" width="20px" alt=""> Ready In: 3
+                        minutes
+                    </div>
+                    <div class="icon-text">
+                        <img src="https://www.7up.com/images/opt-icons/serving-size.png" width="20px" alt=""> Serving
+                        Size: 1 person
+                    </div>
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">DIRECTIONS</div>
+                    <ul class="unordlst">
+                        <li>In a cocktail shaker, combine all ingredients.</li>
+                        <li>Shake vigorously and pour over ice.</li>
+                        <li>Garnish with salt rim and lime slice.</li>
+
+                    </ul>
+                    <p class="mt-3" style="font-size: 15px;"><strong>21+.</strong> Please Drink Responsibly.</p>
+                    <p class="glass-tip mt-3"> <img src="https://www.7up.com/images/recipes/icons/icon-rocks-glass.png"
+                            width="30px" alt="">
+                        Best served in a rocks glass</p>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- tropical snakebite -->
+
+        <div class="mt-5" id="Tropicalsnakebite">
+            <h1 class="head1">TROPICAL SNAKEBITE</h1>
+            <!-- <div id="hr1"></div> -->
+            <p class="subtitle">
+                Picture yourself poolside under a tropical sun as you sip an ice-cold <br> pineapple-mango cocktail with
+                just
+                a hint of jalapeño heat. Okay, now make <br> that vision – at least the cocktail part – come to life in
+                a
+                matter of minutes <br> with the 7UP® Tropical Snakebite.
+
+            </p>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="https://www.7up.com/images/recipes/hero/tropical-snakebite_hero.jpg" alt="" width="380px"
+                        height="300px">
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">INGREDIENTS</div>
+                    <ul class="unordlst">
+                        <li>2 oz. 7UP®</li>
+                        <li>1-1/2 oz. gold tequila</li>
+                        <li>1/2 oz. triple sec</li>
+                        <li>1/2 oz. pineapple juice</li>
+                        <li>1/2 oz. mango juice</li>
+                        <li>Ice</li>
+                        <li>Sliced jalapeños and pineapple wedges, for garnish</li>
+                    </ul>
+                    <div class="icon-text mt-5">
+                        <img src="https://www.7up.com/images/opt-icons/ready-in.png" width="20px" alt=""> Ready In: 3
+                        minutes
+                    </div>
+                    <div class="icon-text">
+                        <img src="https://www.7up.com/images/opt-icons/serving-size.png" width="20px" alt=""> Serving
+                        Size: 1 person
+                    </div>
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">DIRECTIONS</div>
+                    <ul class="unordlst">
+                        <li>In cocktail shaker, combine tequila, triple sec, pineapple juice, mango juice, and ice</li>
+                        <li>Shake, strain, and pour over ice.</li>
+                        <li>Top with 2 oz. of 7UP® and stir.</li>
+                        <li>Garnish with sliced jalapeños and pineapple wedge.</li>
+                    </ul>
+                    <p class="mt-3" style="font-size: 15px;"><strong>21+.</strong> Please Drink Responsibly.</p>
+                    <p class="glass-tip mt-3"> <img
+                            src="https://www.7up.com/images/recipes/icons/icon-stemless-glass.png" width="30px" alt="">
+                        Best served in a stemless glass</p>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- sleigh bells and bubbles -->
+
+        <div class="  mt-5" id="sleighbellsandbubbles">
+            <h1 class="head1">SLEIGH BELLS AND BUBBLES</h1>
+            <!-- <div id="hr1"></div> -->
+            <p class="subtitle">
+                Celebrate the holidays (or any day) with a pitcher of this pretty pink drink <br> we call 7UP® Sleigh
+                Bells
+                and Bubbles. The ingredients are easy to find – <br> you might already have them in your kitchen – and
+                the
+                drink easy to make. <br> But when you serve it up in a champagne flute with a delicate mint leaf <br>
+                garnish, it
+                feels perfectly elegant.
+
+            </p>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="https://www.7up.com/images/recipes/hero/sleigh-bells-and-bubbles_hero.jpg" alt=""
+                        width="380px" height="300px">
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">INGREDIENTS</div>
+                    <ul class="unordlst">
+                        <li>1 bottle sparkling wine</li>
+                        <li>8.4-oz. can sparkling cranberry juice</li>
+                        <li>1-1/2 cups 7UP®</li>
+                        <li>1 cup fresh mint leaves</li>
+                        <li>1 cup frozen cranberries</li>
+                        <li>Mint leaves and cranberries, for garnish</li>
+                    </ul>
+                    <div class="icon-text mt-5">
+                        <img src="https://www.7up.com/images/opt-icons/prep-time.png" width="20px" alt=""> Prep time:2
+                        minutes
+                    </div>
+                    <div class="icon-text ">
+                        <img src="https://www.7up.com/images/opt-icons/ready-in.png" width="20px" alt=""> Ready In: 22
+                        minutes
+                    </div>
+                    <div class="icon-text">
+                        <img src="https://www.7up.com/images/opt-icons/serving-size.png" width="20px" alt=""> Serving
+                        Size: 6 people
+                    </div>
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">DIRECTIONS</div>
+                    <ul class="unordlst">
+                        <li>Combine all ingredients in a large pitcher; gently stir.</li>
+                        <li>Chill for 20 minutes in refrigerator before serving.</li>
+                        <li>Serve in a champagne flute garnished with frozen cranberries and a mint leaf.</li>
+
+
+                    </ul>
+                    <p class="mt-3" style="font-size: 15px;"><strong>21+.</strong> Please Drink Responsibly.</p>
+                    <p class="glass-tip mt-3"> <img
+                            src="https://www.7up.com/images/recipes/icons/icon-champagne-flute.png" width="30px" alt="">
+                        Best served in a champagne flute</p>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- pineapple sheet cake -->
+
+        <div class="  mt-5" id="pineapplesheetcake">
+            <h1 class="head1">PINEAPPLE SHEET CAKE</h1>
+            <!-- <div id="hr1"></div> -->
+            <p class="subtitle">
+                Pineapple and 7UP® take this sheet cake recipe to a new level. The real-fruit <br> glaze and moist
+                yellow
+                cake make this a perfect treat for birthdays and <br> celebrations. Serve it with vanilla bean ice cream
+                for
+                an incredible <br> combination. The recipe serves 12, but hiding it away for yourself is <br> perfectly
+                acceptable
+                too.
+
+            </p>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="https://www.7up.com/images/recipes/hero/pineapple-sheet-cake_hero.jpg" alt=""
+                        width="380px" height="300px">
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">INGREDIENTS</div>
+                    <ul class="unordlst">
+                        <li>Cake</li>
+                        <li>18-1/4 oz. box yellow cake mix</li>
+                        <li>3-1/2 oz. box vanilla instant pudding mix</li>
+                        <li>4 eggs</li>
+                        <li>3/4 cup vegetable oil</li>
+                        <li>1-1/4 cups 7UP®</li>
+                        <li>Pineapple Topping</li>
+                        <li>1-1/2 cups sugar</li>
+                        <li>2 tbsp. all-purpose flour</li>
+                        <li>2 eggs, beaten</li>
+                        <li>1/2 cup butter or margarine</li>
+                        <li>20-oz. can crushed pineapple, undrained</li>
+                        <li>3-1/2 oz. toasted coconut</li>
+                    </ul>
+                    <div class="icon-text mt-5">
+                        <img src="https://www.7up.com/images/opt-icons/prep-time.png" width="20px" alt=""> Prep time:15
+                        minutes
+                    </div>
+                    <div class="icon-text">
+                        <img src="https://www.7up.com/images/opt-icons/cook-time.png" width="20px" alt=""> Cook
+                        time:35-40
+                        minutes
+                    </div>
+                    <div class="icon-text ">
+                        <img src="https://www.7up.com/images/opt-icons/ready-in.png" width="20px" alt=""> Ready In:
+                        50-55
+                        minutes
+                    </div>
+                    <div class="icon-text">
+                        <img src="https://www.7up.com/images/opt-icons/serving-size.png" width="20px" alt=""> Serving
+                        Size: 10-12 people
+                    </div>
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">DIRECTIONS</div>
+                    <ul class="unordlst">
+                        <li>Prepare the topping: Combine sugar and flour in stainless steel saucepan. Stir in eggs,
+                            butter, and pineapple. Cook over low heat, stirring constantly, until thickened. Remove from
+                            heat; stir in coconut.</li>
+                        <li>For the cake: Combine cake mix, pudding mix, eggs, and oil in a mixing bowl. Beat until
+                            light and fluffy. Add 7UP®, and beat well.</li>
+                        <li>Pour into a greased 13x9x2-inch baking pan. Bake at 350° for 35 to 40 minutes or until done.
+                            Remove from oven.</li>
+                        <li>Pour into a greased 13x9x2-inch baking pan. Bake at 350° for 35 to 40 minutes or until done.
+                            Remove from oven.</li>
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- 7up holiday party punch -->
+
+
+        <div class="  mt-5" id="7upholidaypartypunch">
+            <h1 class="head1">7UP® HOLIDAY PARTY PUNCH</h1>
+            <!-- <div id="hr1"></div> -->
+            <p class="subtitle">
+                The most wonderful time of the year shouldn’t require you to make the <br> most difficult of recipes.
+                That’s
+                where this simple yet elegant 7UP® Holiday <br> Party Punch comes in. Everything but the sherbet goes
+                into
+                the punch <br> bowl. The sherbet gets scooped on top. If you’re feeling festive, garnish <br> freely.
+                Set it on
+                the buffet at your next holiday party, and get on with <br> the good times.
+
+            </p>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="https://www.7up.com/images/recipes/hero/7up-holiday-party-punch_hero.jpg" alt=""
+                        width="380px" height="300px">
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">INGREDIENTS</div>
+                    <ul class="unordlst">
+                        <li>4 L. 7UP®</li>
+                        <li>1 qt. raspberry sherbet, or any desired sherbet flavo</li>
+                        <li>1 pt. vanilla ice cream</li>
+                        <li>Mint leaves and raspberries, for garnish</li>
+                    </ul>
+
+                    <div class="icon-text mt-5 ">
+                        <img src="https://www.7up.com/images/opt-icons/ready-in.png" width="20px" alt=""> Ready In: 8
+                        minutes
+                    </div>
+                    <div class="icon-text">
+                        <img src="https://www.7up.com/images/opt-icons/serving-size.png" width="20px" alt=""> Serving
+                        Size: 25 people
+                    </div>
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">DIRECTIONS</div>
+                    <ul class="unordlst">
+                        <li>Add everything except for sherbet into a one-gallon punch bowl.</li>
+                        <li>Float scoops of sherbet on top.</li>
+                        <li>Let sherbet soften in the punch for a few minutes before serving.</li>
+                        <li>Garnish with mint leaves and raspberries</li>
+                    </ul>
+                    <p class="glass-tip mt-3"> <img
+                            src="https://www.7up.com/images/recipes/icons/icon-stemless-glass.png" width="30px" alt="">
+                        Best served in a stemless glass</p>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- tequila smash -->
+
+
+        <div class="  mt-5" id="tequilasmash">
+            <h1 class="head1">TEQUILA SMASH</h1>
+            <!-- <div id="hr1"></div> -->
+            <p class="subtitle">
+                Margaritas and palomas are classic tequila cocktails, but sometimes you <br> want to mix it up. Enter
+                the
+                Tequila Smash. Juice from blackberries gives <br> the drink a beautiful color, 7UP® gives it refreshing
+                bubbles and a hint of <br> sweetness, and the sage leaves add a subtle flavor that elevates this to a
+                <br> very
+                grown-up tequila cocktail.
+
+            </p>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="https://www.7up.com/images/recipes/hero/tequila-smash_hero.jpg" alt="" width="380px"
+                        height="300px">
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">INGREDIENTS</div>
+                    <ul class="unordlst">
+                        <li>2 oz. gold tequila</li>
+                        <li>4 large blackberries with extra for garnish</li>
+                        <li>1/2 oz. fresh lime juice</li>
+                        <li>4 sage leaves with extra for garnish</li>
+                        <li>1 oz. 7UP®</li>
+                        <li>Ice</li>
+                    </ul>
+
+                    <div class="icon-text mt-5 ">
+                        <img src="https://www.7up.com/images/opt-icons/ready-in.png" width="20px" alt=""> Ready In: 5
+                        minutes
+                    </div>
+                    <div class="icon-text">
+                        <img src="https://www.7up.com/images/opt-icons/serving-size.png" width="20px" alt=""> Serving
+                        Size: 1 person
+                    </div>
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">DIRECTIONS</div>
+                    <ul class="unordlst">
+                        <li>In a cocktail shaker, combine blackberries and sage, and muddle.</li>
+                        <li>Add tequila, lime juice, and cubed ice, and shake vigorously.</li>
+                        <li>Strain over ice.</li>
+                        <li>Strain over ice.</li>
+                        <li>Add 1 oz. of 7UP® and stir.</li>
+                        <li>Garnish with a blackberry and sprig of sage.</li>
+
+                    </ul>
+                    <p class="mt-3" style="font-size: 15px;"><strong>21+.</strong> Please Drink Responsibly.</p>
+                    <p class="glass-tip mt-3"> <img src="https://www.7up.com/images/recipes/icons/icon-rocks-glass.png"
+                            width="30px" alt="">
+                        Best served in a rocks glass</p>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- 7up sunrise -->
+
+
+        <div class="  mt-5" id="7UP®sunrise">
+            <h1 class="head1">7UP® SUNRISE</h1>
+            <!-- <div id="hr1"></div> -->
+            <p class="subtitle">
+                The 7UP® Sunrise is our take on the classic cocktail menu staple. <br> With the addition of 7UP® Cherry,
+                it
+                becomes a more refreshing, <br> slightly less sweet version. Add it to the menu for your next brunch,
+                <br> lunch,
+                or cocktail party.
+
+            </p>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="https://www.7up.com/images/recipes/hero/7up-sunrise_hero_m.png" alt="" width="380px"
+                        height="300px">
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">INGREDIENTS</div>
+                    <ul class="unordlst">
+                        <li>1-1/2 oz. tequila</li>
+                        <li>4-1/2 oz. 7UP® Cherry</li>
+                        <li>Splash of Rose’s® Grenadine</li>
+                        <li>Splash of orange juice</li>
+                        <li>Ice</li>
+                        <li>Lime twist, for garnish</li>
+                    </ul>
+
+                    <div class="icon-text mt-5 ">
+                        <img src="https://www.7up.com/images/opt-icons/ready-in.png" width="20px" alt=""> Ready In: 2
+                        minutes
+                    </div>
+                    <div class="icon-text">
+                        <img src="https://www.7up.com/images/opt-icons/serving-size.png" width="20px" alt=""> Serving
+                        Size: 1 person
+                    </div>
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">DIRECTIONS</div>
+                    <ul class="unordlst">
+                        <li>Combine all ingredients.</li>
+                        <li>Stir and pour over ice.</li>
+                        <li>Garnish with a lime twist.</li>
+                    </ul>
+                    <p class="mt-3" style="font-size: 15px;"><strong>21+.</strong> Please Drink Responsibly.</p>
+                    <p class="glass-tip mt-3"> <img src="https://www.7up.com/images/recipes/icons/icon-highball.png"
+                            width="30px" alt="">
+                        Best served in a highball glass</p>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!--tropical vacation  -->
+
+        <div class="  mt-5" id="Tropicalvacation">
+            <h1 class="head1">TROPICAL VACATION</h1>
+            <!-- <div id="hr1"></div> -->
+            <p class="subtitle">
+                Taking a vacation has never been so easy. Forget the packing, <br> trekking, airports, and big spending.
+                Just
+                whip up a glass of the <br> 7UP® Tropical Vacation for a taste of the Caribbean.
+
+            </p>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="https://www.7up.com/images/recipes/hero/tropical-vacation_hero_m.png" alt="" width="380px"
+                        height="300px">
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">INGREDIENTS</div>
+                    <ul class="unordlst">
+                        <li>1/2 oz. pineapple rum</li>
+                        <li>1/2 oz. light rum</li>
+                        <li>Ice</li>
+                        <li>6 oz. 7UP®</li>
+                    </ul>
+
+                    <div class="icon-text mt-5 ">
+                        <img src="https://www.7up.com/images/opt-icons/ready-in.png" width="20px" alt=""> Ready In: 1
+                        minutes
+                    </div>
+                    <div class="icon-text">
+                        <img src="https://www.7up.com/images/opt-icons/serving-size.png" width="20px" alt=""> Serving
+                        Size: 1 person
+                    </div>
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">DIRECTIONS</div>
+                    <ul class="unordlst">
+                        <li>Combine all ingredients.</li>
+                        <li>Serve over ice.</li>
+                    </ul>
+                    <p class="mt-3" style="font-size: 15px;"><strong>21+.</strong> Please Drink Responsibly.</p>
+                    <p class="glass-tip mt-3"> <img
+                            src="https://www.7up.com/images/recipes/icons/icon-hurricane-glass.png" width="30px" alt="">
+                        Best served in a hurricane glass</p>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- 7up mojito -->
+
+
+
+        <div class="  mt-5" id="7upmojito">
+            <h1 class="head1">7UP® MOJITO</h1>
+            <!-- <div id="hr1"></div> -->
+            <p class="subtitle">
+                The mojito is a classic cocktail that originated in Cuba. This 7UP® <br> Mojito is a simplified version
+                using
+                store-bought mojito mix, so <br> you can stir it up easily at home, without needing to muddle <br> limes
+                or add
+                mint. Of course, you can always add those as <br> garnishes to the finished drink.
+            </p>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="https://www.7up.com/images/recipes/hero/7up-mojito_hero_m.png" alt="" width="380px"
+                        height="300px">
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">INGREDIENTS</div>
+                    <ul class="unordlst">
+                        <li>3 oz. Rose’s® Traditional Mojito Mix</li>
+                        <li>1 oz. light rum</li>
+                        <li>3 oz. 7UP®</li>
+                        <li>Ice</li>
+                    </ul>
+
+                    <div class="icon-text mt-5 ">
+                        <img src="https://www.7up.com/images/opt-icons/ready-in.png" width="20px" alt=""> Ready In: 1
+                        minutes
+                    </div>
+                    <div class="icon-text">
+                        <img src="https://www.7up.com/images/opt-icons/serving-size.png" width="20px" alt=""> Serving
+                        Size: 1 person
+                    </div>
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">DIRECTIONS</div>
+                    <ul class="unordlst">
+                        <li>Combine all ingredients.</li>
+                        <li>Serve over ice.</li>
+                    </ul>
+                    <p class="mt-3" style="font-size: 15px;"><strong>21+.</strong> Please Drink Responsibly.</p>
+                    <p class="glass-tip mt-3"> <img src="https://www.7up.com/images/recipes/icons/icon-highball.png"
+                            width="30px" alt="">
+                        Best served in a highball glass</p>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- cherry limeade -->
+
+        <div class="  mt-5" id="cherrylimeade">
+            <h1 class="head1">CHERRY LIMEADE</h1>
+            <!-- <div id="hr1"></div> -->
+            <p class="subtitle">
+                Re-create everyone’s favorite summertime flavor, the Cherry <br> Limeade. It’s a throwback to drive-ins
+                and
+                drive-thrus, and it’s <br> never been more popular. With plenty of copycat cherry lime <br> slush
+                recipes out
+                there, this version keeps it simple with lemon- <br> lime 7UP®, maraschino cherries and syrup, lime,
+                and, of
+                course, <br> crushed ice (it’s all about what kind of ice is in your cup, right?). <br> It’s the best
+                recipe for
+                summer around.
+            </p>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="https://www.7up.com/images/recipes/hero/7up-mojito_hero_m.png" alt="" width="380px"
+                        height="300px">
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">INGREDIENTS</div>
+                    <ul class="unordlst">
+                        <li>12 oz. 7UP®</li>
+                        <li>2 maraschino cherries</li>
+                        <li>2 lime wedges with extra for garnish</li>
+                        <li>2 tbsp. maraschino syrup</li>
+                        <li>Ice</li>
+                    </ul>
+
+                    <div class="icon-text mt-5 ">
+                        <img src="https://www.7up.com/images/opt-icons/ready-in.png" width="20px" alt=""> Ready In: 2
+                        minutes
+                    </div>
+                    <div class="icon-text">
+                        <img src="https://www.7up.com/images/opt-icons/serving-size.png" width="20px" alt=""> Serving
+                        Size: 1 person
+                    </div>
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">DIRECTIONS</div>
+                    <ul class="unordlst">
+                        <li>Put cherries into a glass.</li>
+                        <li>Squeeze the juice of one lime wedge into the glass.</li>
+                        <li>Drop the juiced wedge into the glass as well.</li>
+                        <li>Pour over ice.</li>
+                        <li>Top with 7UP® and maraschino syrup, and stir.</li>
+                        <li>Garnish with lime wedge.</li>
+
+                    </ul>
+                    <p class="glass-tip mt-3"> <img
+                            src="https://www.7up.com/images/recipes/icons/icon-stemless-glass.png" width="30px" alt="">
+                        Best served in a stemless glass</p>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- 7up cake -->
+
+
+        <div class="mt-5" id="7upCake">
+            <h1 class="head1">7UP® CAKE</h1>
+            <!-- <div id="hr1"></div> -->
+            <p class="subtitle">
+                While some dessert trends come and go, the crowd-pleasing <br> cake will forever be invited to all the
+                gatherings, from baby <br> showers to barbecues and swanky dinner parties. By adding <br> 7UP® to the
+                batter, this
+                cake takes on an extra-light texture with <br> just the slightest hint of citrus.
+            </p>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="https://www.7up.com/images/recipes/hero/7up-bundt-cake_hero_m.png" alt="" width="380px"
+                        height="300px">
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">INGREDIENTS</div>
+                    <ul class="unordlst">
+                        <li>CAKE</li>
+                        <li>CAKE 1-1/2 cups margarine or butte</li>
+                        <li>3 cups sugar</li>
+                        <li>5 eggs</li>
+                        <li>3 cups flour</li>
+                        <li>2 tbsp. lemon extract</li>
+                        <li>3/4 cup 7UP®</li>
+                        <li>GLAZE</li>
+                        <li>3-1/4 cups powdered sugar</li>
+                        <li>1 tsp. vanilla</li>
+                        <li>3 tbsp. lemon juice</li>
+                        <li>1/4 cup cold 7UP®</li>
+
+                    </ul>
+                    <div class="icon-text  mt-5">
+                        <img src="https://www.7up.com/images/opt-icons/prep-time.png" width="20px" alt=""> Prep Time:
+                        15 minutes
+                    </div>
+                    <div class="icon-text">
+                        <img src="https://www.7up.com/images/opt-icons/cook-time.png" width="20px" alt=""> Cook Time:
+                        1 hour 30 minutes
+                    </div>
+                    <div class="icon-text">
+                        <img src="https://www.7up.com/images/opt-icons/ready-in.png" width="20px" alt=""> Ready In: 1
+                        hour 45 minutes
+                    </div>
+
+                    <div class="icon-text">
+                        <img src="https://www.7up.com/images/opt-icons/serving-size.png" width="20px" alt=""> Serving
+                        Size: 6-8 people
+                    </div>
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">DIRECTIONS</div>
+                    <ul class="unordlst">
+                        <li>Preheat oven to 325°.</li>
+                        <li>Using an electric hand mixer, beat the sugar and butter until creamy.</li>
+                        <li>Add in lemon extract and mix.</li>
+                        <li>Add in eggs and mix.</li>
+                        <li>Add in flour and mix.</li>
+                        <li>Add in 7UP® and mix for 1 minute.</li>
+                        <li>Scrape down the sides of the bowl.</li>
+                        <li>Mix for 1 minute at low speed.</li>
+                        <li>Pour batter into a well-greased jumbo ring cake pan.</li>
+                        <li>Bake for 1 hour, or up to 1 hour and 20 minutes.</li>
+                        <li>While the cake bakes, make glaze. Using an electric hand mixer, combine the powdered sugar,
+                            vanilla, lemon juice, and 7UP®. Beat until smooth</li>
+                        <li>Let cake stand in the pan for about 10 minutes.</li>
+                        <li>Turn cake over onto a plate or platter, remove pan.</li>
+                        <li>Let cool, then drizzle with the glaze.</li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+
+
+        <!-- 7up biscuit -->
+
+        <div class="  mt-5" id="7upbuiscuits">
+            <h1 class="head1">7UP® BISCUITS</h1>
+            <!-- <div id="hr1"></div> -->
+            <p class="subtitle">
+                If we know anything about biscuits, it’s that everyone has their own <br> preferred recipe and texture.
+                If
+                you fall into the camp of light and fluffy <br> biscuits that are easy to make, read on. 7UP® and your
+                favorite biscuit mix <br> can put a treat on the table in no time.
+            </p>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="https://www.7up.com/images/recipes/hero/7up-biscuits_hero.jpg" alt="" width="380px"
+                        height="300px">
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">INGREDIENTS</div>
+                    <ul class="unordlst">
+                        <li>4 cups biscuit mix</li>
+                        <li>1 cup sour cream</li>
+                        <li>1 cup 7UP®</li>
+                        <li>1/2 cup melted butter</li>
+
+
+                    </ul>
+                    <div class="icon-text  mt-5">
+                        <img src="https://www.7up.com/images/opt-icons/prep-time.png" width="20px" alt=""> Prep Time:
+                        25 minutes
+                    </div>
+                    <div class="icon-text">
+                        <img src="https://www.7up.com/images/opt-icons/cook-time.png" width="20px" alt=""> Cook Time:
+                        20-25 minutes
+                    </div>
+                    <div class="icon-text">
+                        <img src="https://www.7up.com/images/opt-icons/ready-in.png" width="20px" alt=""> Ready In: 1
+                        hour
+                    </div>
+
+                    <div class="icon-text">
+                        <img src="https://www.7up.com/images/opt-icons/serving-size.png" width="20px" alt=""> Serving
+                        Size: 6-8 people
+                    </div>
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">DIRECTIONS</div>
+                    <ul class="unordlst">
+                        <li>Preheat oven to 425°.</li>
+                        <li>Melt butter and pour into a baking dish.</li>
+                        <li>In a bowl, cut the sour cream into the biscuit mix.</li>
+                        <li>Add the 7UP® and combine until dough is just mixed.</li>
+                        <li>Place the dough on a floured surface and roll until it’s about 1 inch thick.</li>
+                        <li>Use a biscuit cutter to cut the biscuits.</li>
+                        <li>Place all the biscuits in the pan with the melted butter</li>
+                        <li>Bake until golden brown, 20-25 minutes.</li>
+
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+
+
+        <!-- 7&7 -->
+
+        <div class=" mt-5" id="7&7">
+            <h1 class="head1">7 & 7</h1>
+            <!-- <div id="hr1"></div> -->
+            <p class="subtitle">
+                The 7 & 7 cocktail is a classic, an icon, an old-school cocktail. But that <br> doesn’t mean you should
+                skip
+                it for whatever the new "It" drink happens to <br> be. Especially because it’s so simple: Just Seagram’s
+                7
+                Crown Blended <br> Whiskey and 7UP® over ice. Even if it’s not the drink for you, knowing how to <br>
+                make it for
+                someone else can definitely come in handy.
+            </p>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="https://www.7up.com/images/recipes/hero/7-7_hero.jpg" alt="" width="380px" height="300px">
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">INGREDIENTS</div>
+                    <ul class="unordlst">
+                        <li>5 oz. 7UP®</li>
+                        <li>1.5 oz. Seagram’s 7 Crown Blended Whiskey</li>
+                        <li>Slice of lime</li>
+                    </ul>
+
+                    <div class="icon-text mt-5 ">
+                        <img src="https://www.7up.com/images/opt-icons/ready-in.png" width="20px" alt=""> Ready In: 2
+                        minutes
+                    </div>
+                    <div class="icon-text">
+                        <img src="https://www.7up.com/images/opt-icons/serving-size.png" width="20px" alt=""> Serving
+                        Size: 1 person
+                    </div>
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">DIRECTIONS</div>
+                    <ul class="unordlst">
+                        <li>Combine all ingredients. Serve over ice.</li>
+                    </ul>
+                    <p class="mt-3" style="font-size: 15px;"><strong>21+.</strong> Please Drink Responsibly.</p>
+                    <p class="glass-tip mt-3"> <img
+                            src="https://www.7up.com/images/recipes/icons/icon-stemless-glass.png" width="30px" alt="">
+                        Best served in a stemless glass</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 7up shirley temple bundt cake -->
+        <div class="mt-5" id="7upshirleytemplebundtcake ">
+            <h1 class="head1">7UP® SHIRLEY TEMPLE BUNDT CAKE</h1>
+            <!-- <div id="hr1"></div> -->
+            <!-- <p class="subtitle">
+                
+            </p> -->
+
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="https://www.7up.com/images/recipes/hero/shirley-temple-bundt-cake_hero.jpg" alt=""
+                        width="380px" height="300px">
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">INGREDIENTS</div>
+                    <ul class="unordlst">
+                        <li>1½ cups (3 sticks) unsalted butter, softened</li>
+                        <li>3 cups sugar</li>
+                        <li>5 eggs, at room temperature</li>
+                        <li>1 tablespoon lemon zest (about 1 lemon)</li>
+                        <li>2 teaspoons vanilla paste</li>
+                        <li>¾ cup 7UP® Shirley Temple*</li>
+                        <li>3 cups cake flour</li>
+                        <li>Pinch of salt</li>
+                        <li>Red food coloring (optional)</li>
+                        <li>Vanilla icing, for decorating (optional)</li>
+                        <li>*recommend using the regular 7UP® Shirley Temple</li>
+
+
+                    </ul>
+                </div>
+                <div class="col-md-4 pt-3">
+                    <div class="section-title">DIRECTIONS</div>
+                    <ul class="unordlst">
+                        <li>Preheat the oven to 325°F and brush the inside of a 12” Bundt pan completely with butter.
+                            Dust flour into the pan, rotating to get every nook coated. Add more flour as needed,
+                            shaking any excess out into the sink. (This helps ensure your cake doesn’t get stuck.)</li>
+                        <li>Combine the butter and sugar in the bowl of a stand mixer fit with the paddle attachment.
+                            Beat on medium-high for about 7 minutes, until light and fluffy. Scrape down the sides of
+                            the bowl and add the eggs one at a time, mixing completely between each addition. Add the
+                            vanilla and lemon zest</li>
+                        <li>With the mixer on low, add 1 cup cake flour and salt, followed by half of the 7UP® Shirley
+                            Temple. Add 1 more cup flour, then mix in the remaining 7UP® Shirley Temple. Stir in the
+                            last cup of flour, mixing just until no streaks remain.</li>
+                        <li>Fold in a few drops of food coloring if desired, mixing just until combined.</li>
+                        <li>Pour the batter into the prepared pan and bake for 1 hour to 1 hour 15 minutes, until a
+                            toothpick inserted comes out clean.</li>
+                        <li>Remove the pan from the oven and let sit for 1 minute. Cover the Bundt with a wire rack or
+                            cutting board and use a tea towel to flip it over, knocking on the top to release the cake
+                            from the pan. Carefully lift the pan off the cake and let cool.</li>
+                        <li>Decorate with your favorite icing before serving. (Optional)</li>
+                        <li>
+                            <h4>To make the icing</h4>
+                        </li>
+                        <li>Add the butter to the bowl of a stand mixer fitted with the whisk attachment and beat on
+                            high for 1 minute. With the mixer on low, add the vanilla and mix to combine. Scrape down
+                            the sides of the bowl.</li>
+                        <li>Add the salt and mix, then add the sugar one cup at a time, until completely incorporated.
+                            Scrape the sides of the bowl again and mix on high for 3 minutes, until light and fluffy.
+                        </li>
+                        <li>Stir in the milk 1 tablespoon at a time, until the icing is smooth and</li>
+                        <li>Add a few drops of food coloring, mixing until no streaks remain. (Optional)</li>
+                        <li>Transfer the icing to a piping bag and pipe over the cooled Bundt cake. Scatter rainbow
+                            sprinkles on top and serve.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="container-fluid green-box text-center text-white">
+        <h1 class="mt-5 py-5">Tips from 7UP</h1>
+        <p>The 7 & 7 drink stems from Seagram’s 7 Crown Blended Whiskey and 7UP®, <br> the original two ingredients that
+            bartenders used to make this drink. Visit <br> Seagrams7.com to complete the recipe.</p>
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="text-white">
+        <div class="container text-center">
+            <!-- Link Row -->
+            <div class="row justify-content-center mb-2">
+                <div class=" anchor col-auto pt-3">
+                    <a href="#" class="text-white mx-2">Privacy Policy</a>
+                    <a href="#" class="text-white mx-2">CA Notice of Collection</a>
+                    <a href="#" class="text-white mx-2">Do Not Sell or Share My Personal Information</a>
+                    <a href="#" class="text-white mx-2">Terms of Use</a>
+                    <a href="#" class="text-white mx-2">Accessibility</a>
+                    <a href="#" class="text-white mx-2">Contact</a>
+                    <a href="#" class="text-white mx-2">FAQ</a>
+                    <a href="#" class="text-white mx-2">Careers</a>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="row">
+                <div class=" para col text-center">
+
+                    <p>
+                        7UP and BE UPTIMISTIC are trademarks of Dr Pepper/Seven Up, Inc. © 2024 Dr Pepper/Seven Up, Inc.
+
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+</body>
+
+</html>

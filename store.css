@@ -1,0 +1,217 @@
+* {
+    font-family: "Libertinus Math", system-ui;
+    /* overflow-x: hidden; */
+}
+
+.navbar {
+    background-color:#017b01;
+    height: 120px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links li {
+    margin-right: 10px;
+    color: white;
+    font-weight: 800;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    font-weight: 800;
+    margin-right: 25px;
+    text-decoration: none;
+}
+.nav-links a:hover{
+    color: #fff;
+}
+.nav-item a:visited{
+    color: #fff;
+}
+.nav-item i{
+    font-weight: 500;
+    
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+#hr {
+    width: 200px;
+    height: 0.1rem;
+    background-color: white;
+}
+
+
+.container {
+padding-top: 30px;
+padding-bottom: 20px;
+}
+
+.head2{
+    color: #017b01;
+    font-size: 30px;
+    font-weight: bold;
+}
+.store-locator-section {
+background-color: #ffffff;
+border-radius: 8px;
+box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+padding: 30px;
+}
+.location-search-box {
+background-color: #f0f0f0; /* Light grey background for the box */
+padding: 15px 20px;
+border-radius: 6px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+margin-bottom: 30px;
+}
+.location-text {
+font-size: 1.1rem;
+color: #333;
+font-weight: bold;
+}
+.product-selection-section {
+margin-top: 30px;
+border-top: 1px solid #eee;
+padding-top: 20px;
+}
+.product-card {
+text-align: center;
+padding: 15px;
+border: 1px solid #e9ecef;
+border-radius: 8px;
+background-color: #fff;
+position: relative;
+height: 100%; /* Ensure cards are same height in a row */
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+align-items: center;
+}
+.product-card img {
+max-width: 80%;
+height: auto;
+margin-bottom: 10px;
+}
+.product-checkbox {
+position: absolute;
+top: 10px;
+right: 10px;
+width: 24px;
+height: 24px;
+cursor: pointer;
+}
+.product-name {
+font-weight: 500;
+color:black;
+margin-top: auto; /* Push name to bottom if card content varies */
+}
+
+
+/* center section */  
+
+.container{
+    width: 90%;
+    max-width: 1200px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.header{
+    text-align: right;
+    color: black;
+    font-size: 0.9rem;
+    margin-bottom: 50px;
+}
+
+.header p{
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 5px;
+}
+.header a{
+    color: black;
+}
+/* .destini-logo{
+    height: 1rem;
+    vertical-align: middle;
+} */
+
+.privacy-link{
+    color: #607d8b;
+    text-decoration: none;
+    border-left: 1px solid #607d8b;
+    padding-left: 5px;
+    margin-left: 5px;
+}
+.privacy-link:hover{
+    text-decoration: underline;
+}
+.destini-logo{
+    color: #607d8b;
+    text-decoration: none;
+    /* border-left: 1px solid #607d8b; */
+    padding-left: 5px;
+    margin-left: 5px;
+}
+
+.destini-logo:hover{
+    text-decoration: underline;
+
+}
+
+.content-text{
+    text-align: center;
+    color: green;
+    font-size: 23px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+ @media(max-width:768){
+    .header{
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .header p{
+        justify-content: center;
+    }
+ }
+/* footer */
+
+footer a:hover {
+    text-decoration: underline;
+    color: white;
+}
+
+footer {
+    background-color: rgb(58, 56, 56);
+    height: 130px;
+}
+
+.anchor a {
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.anchor a:hover {
+    text-decoration: underline;
+}
+
+.para {
+    font-size: 15px;
+}

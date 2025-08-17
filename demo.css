@@ -1,0 +1,138 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #008000; /* Dark green background */
+    color: white; /* Default text color */
+    overflow: hidden; /* Hide overflow from animations */
+}
+
+.app-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header Navbar - Bootstrap handles much of this */
+
+/* Main Product Section */
+.product-section {
+    flex-grow: 1;
+}
+
+.product-gallery {
+    height: 100%; /* Take full height of its column */
+    /* Custom positioning for cans */
+}
+
+.product-can {
+    height: 70%; /* Adjust size of cans */
+    object-fit: contain;
+    transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+    /* Initial states for positioning. These will be overridden by JS for current state. */
+    left: 50%; /* Center relative to its parent initially */
+    transform: translateX(-50%) translateY(0); /* Adjust to visually center */
+    opacity: 0; /* Hidden by default, JS will manage visibility */
+    z-index: 1; /* Default z-index */
+}
+
+/* Specific classes for can positioning managed by JavaScript */
+.product-can.current {
+    transform: translateX(-50%) translateY(0); /* Centered */
+    opacity: 1;
+    z-index: 3;
+}
+
+.product-can.prev {
+    transform: translateX(-150%) translateY(0); /* Left off-screen */
+    opacity: 0;
+    z-index: 2;
+}
+
+.product-can.next {
+    transform: translateX(50%) translateY(0); /* Right off-screen (relative to center) */
+    opacity: 0;
+    z-index: 2;
+}
+
+/* Transition classes for smooth movement */
+.product-can.slide-in-right {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+}
+
+.product-can.slide-out-left {
+    transform: translateX(-150%) translateY(0);
+    opacity: 0;
+}
+
+.product-can.slide-in-left {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+}
+
+.product-can.slide-out-right {
+    transform: translateX(50%) translateY(0);
+    opacity: 0;
+}
+
+
+/* Adjusting the visual position for the three visible cans */
+/* These values are highly dependent on your image sizes and desired overlap */
+#product-image-left.product-can { left: 20%; transform: translateX(-50%); } /* Adjust as needed */
+#product-image-center.product-can { left: 50%; transform: translateX(-50%); } /* Keep center */
+#product-image-right.product-can { left: 80%; transform: translateX(-50%); } /* Adjust as needed */
+
+/* Ensure the currently visible cans are styled */
+#product-image-left.current,
+#product-image-center.current,
+#product-image-right.current {
+    opacity: 1; /* Ensure current ones are visible */
+}
+
+
+.navigation-arrows {
+    display: flex;
+    gap: 150px; /* Space between arrows */
+}
+
+.arrow {
+    width: 50px; /* Size of arrows */
+    height: 50px;
+    cursor: pointer;
+    filter: invert(100%); /* Make white if images are black */
+}
+
+/* Product Details - Bootstrap classes handle much of this */
+.product-details {
+    padding-left: 50px; /* Space from cans */
+}
+
+.read-reviews {
+    cursor: pointer;
+}
+
+/* Footer Customizations */
+.footer-custom {
+    background-color: rgba(0, 0, 0, 0.2); /* Slightly transparent dark footer */
+}
+
+.search-box-custom {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 0 10px; /* Adjust padding as input-group controls padding */
+    width: 200px; /* Set a width for the search box */
+}
+
+.search-box-custom .form-control {
+    color: white !important; /* Force white text */
+}
+
+.search-box-custom .form-control::placeholder {
+    color: rgba(255, 255, 255, 0.7); /* Lighter placeholder text */
+}
+
+.search-icon {
+    width: 20px;
+    height: 20px;
+    filter: invert(100%); /* Make white */
+}
